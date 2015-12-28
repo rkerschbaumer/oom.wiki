@@ -1,4 +1,4 @@
-## Additional Help
+### Additional Help
 
 [Set Up Git](https://help.github.com/articles/set-up-git/)
 
