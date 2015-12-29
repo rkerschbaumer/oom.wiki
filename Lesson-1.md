@@ -3,10 +3,10 @@
   Install C#
 
   ### Windows
-  Visual Studio 2015 Community, https://www.visualstudio.com
+    Visual Studio 2015 Community, https://www.visualstudio.com
 
   ### Linux, Mac OS X
-  MonoDevelop, http://www.monodevelop.com
+    MonoDevelop, http://www.monodevelop.com
 
 ## T1.2
   install git (https://tortoisegit.org)
