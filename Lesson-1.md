@@ -43,4 +43,4 @@
 
   See [Walkthrough - Hello World](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World)
   
-  **IMPORTANT** In the next lesson you will be asked to show your github account containing the project!
+  **IMPORTANT** In the next lesson you will be asked to show your github account containing this project!
