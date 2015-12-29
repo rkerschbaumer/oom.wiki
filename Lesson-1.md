@@ -39,6 +39,8 @@
   See [Walkthrough - Clone Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Clone-Repository)
 
 ## T1.6
-  create *Hello World* project
+  create a *Hello World* project in `<your-oom-repository>/tasks/T1.6`
 
   See [Walkthrough - Hello World](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World)
+  
+  **IMPORTANT** In the next lesson you will be asked to show your github account containing the project!
