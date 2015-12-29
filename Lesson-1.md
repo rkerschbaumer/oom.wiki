@@ -1,4 +1,4 @@
-# Lesson 1
+# Tasks
 ## T1.1
   install C# (Visual Studio 2015 Community, https://www.visualstudio.com)
 
