@@ -26,5 +26,5 @@
 
 8. Finally, commit your work to your local repository.
 
-See 
+See [Walkthrough - Git Commit and Push](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Commit-Push)
   
