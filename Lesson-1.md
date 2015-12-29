@@ -2,11 +2,11 @@
 ## T1.1
   Install C#
 
-  * **Windows**
+  * **on Windows**
 
     Visual Studio 2015 Community, https://www.visualstudio.com
 
-  * **Linux, Mac OS X**
+  * **on Linux or Mac OS X**
 
     Xamarin Studio, http://www.monodevelop.com/download
 
