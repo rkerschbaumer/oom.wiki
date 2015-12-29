@@ -13,15 +13,12 @@
 ## T1.2
   install git
  
-  * **on Windows**
+  * ** on Windows, Linux or Mac OS X
+  http://git-scm.com/downloads
+
+  * **[optional] Windows Shell Extension **
 
   https://tortoisegit.org
-
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/git0.png)
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/git1.png)
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/git2.png)
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/git3.png)
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/git4.png)
 
 ## T1.3
   register github account
