@@ -1,6 +1,6 @@
 # Tasks
 ## T1.1
-  Install C#
+  install C#
 
   * **on Windows**
 
@@ -12,6 +12,8 @@
 
 ## T1.2
   install git (https://tortoisegit.org)
+ 
+  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/git0.png)
 
 ## T1.3
   register github account
