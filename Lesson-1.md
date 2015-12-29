@@ -35,3 +35,5 @@
 
 ## T1.5
   clone *oom* repository to local machine
+
+  See [Walkthrough - Clone Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Clone-Repository)
