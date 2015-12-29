@@ -1,3 +1,5 @@
+0. Log in at github.com
+
 1. Copy repository URL
 
 ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/github7.png)
