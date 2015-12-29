@@ -2,10 +2,12 @@
 ## T1.1
   Install C#
 
-  * Windows
+  * **Windows**
+
     Visual Studio 2015 Community, https://www.visualstudio.com
 
-  * Linux, Mac OS X
+  * **Linux, Mac OS X**
+
     MonoDevelop, http://www.monodevelop.com
 
 ## T1.2
