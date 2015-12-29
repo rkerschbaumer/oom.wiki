@@ -24,7 +24,7 @@
 
 ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldxamarin5.png)
 
-8. Finally, commit your work to your local repository.
+8. Finally, commit your work to your repository.
 
 See [Walkthrough - Git Commit and Push](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Commit-Push)
   
