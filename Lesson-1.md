@@ -43,4 +43,6 @@
 
   See [Walkthrough - Hello World](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World)
   
-  **IMPORTANT** In the next lesson you will be asked to show your github account containing this project!
+## Checklist for Lesson 2
+  1. be prepared to log in to your github account ...
+  2. and show the *Hello World* project in the `tasks/T1.6` folder
