@@ -26,5 +26,7 @@
 ## T1.3
   register github account
 
+  https://github.com
+
 ## T1.4
   clone repository https://github.com/bicoom/oom to your computer
