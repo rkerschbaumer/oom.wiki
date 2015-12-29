@@ -17,7 +17,7 @@
 
   http://git-scm.com/downloads
 
-  see [Walkthrough - Windows Git Install](https://github.com/bicoom/oom/wiki/Walkthrough---Windows-Git-Install) to set correct options
+  on Windows please see [Walkthrough](https://github.com/bicoom/oom/wiki/Walkthrough---Windows-Git-Install) for correct options
 
   * **[optional] Windows Shell Extension**
 
