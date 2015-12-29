@@ -14,6 +14,7 @@
   install git
  
   * ** on Windows, Linux or Mac OS X
+
   http://git-scm.com/downloads
 
   * **[optional] Windows Shell Extension **
