@@ -8,7 +8,7 @@
 
   * **Linux, Mac OS X**
 
-    MonoDevelop, http://www.monodevelop.com
+    Xamarin Studio, http://www.monodevelop.com/download
 
 ## T1.2
   install git (https://tortoisegit.org)
