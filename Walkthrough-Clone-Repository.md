@@ -1,4 +1,4 @@
-0. Log in at github.com
+0. Log in to https://github.com
 
 1. Copy repository URL
 
