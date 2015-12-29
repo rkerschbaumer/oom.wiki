@@ -1,4 +1,4 @@
-1. Log in to github.com
+1. Log in to https://github.com
 2. Search for "user:bicoom"
 ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/github3.png)
 3. Click on repository "bicoom/oom"
