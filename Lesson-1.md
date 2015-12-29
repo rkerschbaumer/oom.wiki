@@ -24,10 +24,14 @@
   https://tortoisegit.org
 
 ## T1.3
-  register github account at https://github.com
+  register a github account at https://github.com
+
+  See [Walkthrough - Sign Up Github](https://github.com/bicoom/oom/wiki/Walkthrough-Sign-Up-Github)
 
 ## T1.4
   fork repository https://github.com/bicoom/oom
+
+  See [Walkthrough - Fork Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Fork-Repository)
 
 ## T1.5
   clone repository to local machine
