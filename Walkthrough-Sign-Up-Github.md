@@ -1,0 +1,1 @@
+![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/github0.png)
