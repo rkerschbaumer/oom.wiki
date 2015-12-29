@@ -34,4 +34,4 @@
   See [Walkthrough - Fork Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Fork-Repository)
 
 ## T1.5
-  clone *oom repository* to local machine
+  clone *oom* repository to local machine
