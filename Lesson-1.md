@@ -37,3 +37,8 @@
   clone *oom* repository to local machine
 
   See [Walkthrough - Clone Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Clone-Repository)
+
+## T1.6
+  create *Hello World* project
+
+  See [Walkthrough - Hello World](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World)
