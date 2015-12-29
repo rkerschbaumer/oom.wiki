@@ -13,3 +13,4 @@
 4. Done!
 
   ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/clone2.png)
+  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/clone3.png)
