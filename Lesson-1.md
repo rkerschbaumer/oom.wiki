@@ -13,11 +13,11 @@
 ## T1.2
   install git
  
-  * ** on Windows, Linux or Mac OS X
+  * **on Windows, Linux or Mac OS X**
 
   http://git-scm.com/downloads
 
-  * **[optional] Windows Shell Extension **
+  * **[optional] Windows Shell Extension**
 
   https://tortoisegit.org
 
