@@ -1,0 +1,4 @@
+![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/github3.png)
+![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/github4.png)
+![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/github5.png)
+![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/github6.png)
