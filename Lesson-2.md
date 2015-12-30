@@ -19,6 +19,9 @@
     * prints properties of these objects to the console (using Console.WriteLine)
     * calls methods on these objects and prints the effects to the console (e.g. if you call UpdatePrice on a book, you would print the price of the book again to see if it really changed)
 
+## T2.4
+  * Commit and push all your changes to your git repository.
+
 ## Checklist for Lesson 3
   1. be prepared to log in to your github account ...
   2. and present your project in the `tasks/T2` folder
