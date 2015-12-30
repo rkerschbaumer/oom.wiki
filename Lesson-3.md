@@ -15,8 +15,8 @@ Extend your project (`<your-oom-repository>/tasks/T2`) you started last time.
   * Add some test code similar to the lesson3 example (e.g. a loop over the array which prints properties or returns values of method calls).
 
 ## T3.5
-  * Commit and push all your changes to your gut repository.
+  * Commit and push all your changes to your git repository.
 
-## Checklist for Lesson 3
+## Checklist for Lesson 4
   1. be prepared to log in to your github account ...
   2. ... and present your project
