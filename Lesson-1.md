@@ -28,9 +28,50 @@
   Relevant content will be merged back into the [wiki](https://github.com/bicoom/oom/wiki)
   and will be rewarded with **bonus points** for your score.
 
-# First Steps in C# (for C programmers)
+# C# for C Programmers - First Steps
 
-  See [lesson1/Program.cs](https://github.com/bicoom/oom/blob/master/lessons/lesson1/lesson1/Program.cs).
+## Some differences between C# and C
+  * no pointers in C#
+    * actually there are pointers, but you usually do not need them
+  * no manual memory management in C#
+    * instead of `malloc` and `free`, memory is automatically managed by a garbage collector
+  * arrays are actual types
+    * e.g. they know their length
+  * there is a built-in `string` type
+    * no more character arrays
+  * there is a built-in `bool` type
+    * with possible values `true` and `false`
+  
+## Variables and Primitive Types
+
+Variable declarations work exactly the same as in C, e.g.
+
+```c#
+int a = 5;
+string hello = "Hello World!";
+double x = 123.456;
+bool b = true;
+```
+
+## Console
+
+```c#
+// instead of printf, use Console.WriteLine
+Console.WriteLine("Hello World!");
+```
+
+## Strings
+
+```c#
+// strings and other values can be concatenated using `+`.
+Console.WriteLine("The value of x*a is " + (x * a) + ", and b is " + b + ".");
+
+// ... or you can use place holders ...
+Console.WriteLine("The value of x*a is {0}, and b is {1}.", x * a, b);
+
+// ... or string interpolation
+Console.WriteLine($"The value of x*a is {x * a}, and b is {b}.");
+```
 
 # Tasks
 
