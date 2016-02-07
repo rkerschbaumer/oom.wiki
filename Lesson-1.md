@@ -12,14 +12,13 @@
 
 # Grading
 
-  You can score 24 points for each of the lessons 1 to 7 by completing associated tasks (7 x 24 = 168).
+  You can score 7 x 24 points for the first 7 lessons by completing tasks (168 points total).
 
-  In lesson 8 there will be a final evaluation of all your work, where you can score an additional 168 points.
+  Lesson 8 will be a final evaluation of all your work, where you can score an additional 168 points.
 
-  Therefore you can score a maximum of 336 points for OOD/OOP, which is exactly 50% of the complete OOM course.
+  Therefore you can score a total maximum of 336 points for OOD/OOP, which is exactly 50% of the complete OOM course.
  
   The other 50% can be scored in the OOA lessons.
-  See [Richtlinien](https://cis.technikum-wien.at/documents/bic/2/oom/semesterplan/BasisvortragV30B_BIC.pdf) for all the details.
 
 # Help and Feedback
 
