@@ -73,6 +73,32 @@ Console.WriteLine("The value of x*a is {0}, and b is {1}.", x * a, b);
 Console.WriteLine($"The value of x*a is {x * a}, and b is {b}.");
 ```
 
+## Arrays
+
+Array declarations have a slightly different syntax than in C.
+Instead of `int a[]` you say `int[] a` in C#.
+
+```c#
+int[] xs = new int[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+int firstElement = xs[0];
+xs[9] = 100;
+```
+
+## Type Inference
+
+Instead of manually specifying the types of variables, the compiler will automatically find out the correct type of a variable or an expression, where possible.
+
+So instead of typing
+```c#
+int[] xs = new int[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+```
+you can also say
+```c#
+var xs = new [] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+```
+In the second example, the type of `xs` is still `int[]`, we simply did not have to write down the obvious.
+While this is a trivial example, we will later see that for more complex types, this leads to much cleaner and more succinct code.
+
 # Tasks
 
   ... to be completed for lesson 2!
