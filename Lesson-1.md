@@ -29,6 +29,9 @@
   and will be rewarded with **bonus points** for your score.
 
 # Tasks
+
+  ... to be completed for lesson 2!
+
 ## T1.1
   install C#
 
