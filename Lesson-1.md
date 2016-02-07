@@ -2,13 +2,13 @@
 ## T1.1
   install C#
 
-  * **on Windows, Linux or Mac OS X**
-
-    Xamarin Studio, http://www.monodevelop.com/download
-
   * **on Windows only**
 
     Visual Studio 2015 Community, https://www.visualstudio.com
+
+  * **on Windows, Linux or Mac OS X**
+
+    Xamarin Studio, http://www.monodevelop.com/download
 
 ## T1.2
   install git
