@@ -21,6 +21,14 @@
   The other 50% can be scored in the OOA lessons.
   See [Richtlinien](https://cis.technikum-wien.at/documents/bic/2/oom/semesterplan/BasisvortragV30B_BIC.pdf) for all the details.
 
+# Help and Feedback
+
+  Use [the issue tracker](https://github.com/bicoom/oom/issues) for questions, suggestions, improvements, reporting of errors, or other feedback.
+
+  Help out your colleagues by answering and commenting issues.
+
+  Relevant content will be merged back into the [wiki](https://github.com/bicoom/oom/wiki).
+
 # Tasks
 ## T1.1
   install C#
