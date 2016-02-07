@@ -27,7 +27,7 @@
 
   Help out your colleagues by answering and commenting issues.
 
-  Relevant content will be merged back into the [wiki](https://github.com/bicoom/oom/wiki).
+  Relevant content will be merged back into the [wiki](https://github.com/bicoom/oom/wiki) and will be rewarded with bonus points for our score.
 
 # Tasks
 ## T1.1
