@@ -27,6 +27,8 @@
 
 [Sign up](https://github.com/bicoom/oom/wiki/Walkthrough-Sign-Up-Github)
 
+[Fork Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Fork-Repository)
+
 ### Git
 
 [Install on Windows](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Install-Windows)
@@ -34,8 +36,6 @@
 [Install on Linux](http://git-scm.com/download/linux)
 
 [Install on Mac OS X](http://git-scm.com/download/mac)
-
-[Fork Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Fork-Repository)
 
 [Clone Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Clone-Repository)
 
