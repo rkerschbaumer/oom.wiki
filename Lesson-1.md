@@ -1,3 +1,15 @@
+# Introduction
+
+  In the previous semester you learned the C programming language - a procedural programming language.
+  In this semester, we will have a look at object-oriented programming (OOP) and design (OOD).
+  
+  OOP does not replace anything you learned in C-Programming, but provides additional concepts and tools.
+  Everything you learned in C-programming is still useful.
+  
+  Even better, since C# and C (and Java and C++) share the same fundamental syntax, you can immediately start coding in C# and we will gradually add all the new concepts.
+
+  As this is a hands-on course, you will immediately dive into C# programming, and as an added bonus, you will also become familiar with modern cooperative software development practices, like distributed source control, issue tracking, wiki-based project documentation and continuous integration. 
+
 # Tasks
 ## T1.1
   install C#
