@@ -10,6 +10,17 @@
 
   As this is a hands-on course, you will immediately dive into C# programming, and as an added bonus, you will also become familiar with modern cooperative software development practices, like distributed source control, issue tracking, wiki-based project documentation and continuous integration. 
 
+# Grading (Benotung)
+
+  You can score 24 points for each of the lessons 1 to 7 by completing the associated tasks (7 x 24 = 168).
+
+  In lesson 8 there will be a final evaluation of all your work, where you can score an additional 168 points.
+
+  Therefore you can score a maximum of 336 points for OOD/OOP, which is exactly 50% of the complete OOM course.
+ 
+  The other 50% can be scored in the OOA lessons.
+  See [Richtlinien](https://cis.technikum-wien.at/documents/bic/2/oom/semesterplan/BasisvortragV30B_BIC.pdf) for all the details.
+
 # Tasks
 ## T1.1
   install C#
