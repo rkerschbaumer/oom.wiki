@@ -1,4 +1,8 @@
-### Tasks
+## Documentation
+
+[C#](https://github.com/bicoom/oom/wiki/C%23), [Git](https://github.com/bicoom/oom/wiki/Git)
+
+## Tasks
 
 [Lesson 1](https://github.com/bicoom/oom/wiki/Lesson-1)
 
@@ -15,3 +19,28 @@
 [Lesson 7](https://github.com/bicoom/oom/wiki/Lesson-7)
 
 [Lesson 8](https://github.com/bicoom/oom/wiki/Lesson-8)
+
+
+## Walkthroughs
+
+### Github
+
+[Sign up](https://github.com/bicoom/oom/wiki/Walkthrough-Sign-Up-Github)
+
+### Git
+
+[Install on Windows](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Install-Windows)
+
+[Install on Linux](http://git-scm.com/download/linux)
+
+[Install on Mac OS X](http://git-scm.com/download/mac)
+
+[Fork Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Fork-Repository)
+
+[Clone Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Clone-Repository)
+
+[Commit and Push](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Commit-Push)
+
+### Xamarin Studio
+
+[Create Project](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World)
