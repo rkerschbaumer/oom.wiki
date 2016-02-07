@@ -17,7 +17,6 @@
   Lesson 8 will be a final evaluation of all your work, where you can score an additional 168 points.
 
   Therefore you can score a total maximum of 336 points for OOD/OOP, which is exactly 50% of the complete OOM course.
- 
   The other 50% can be scored in the OOA lessons.
 
 # Help and Feedback
