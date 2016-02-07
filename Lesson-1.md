@@ -10,7 +10,7 @@
 
   As this is a hands-on course, you will immediately dive into C# programming, and as an added bonus, you will also become familiar with modern cooperative software development practices, like distributed source control, issue tracking, wiki-based project documentation and continuous integration. 
 
-# Grading (Benotung)
+# Grading
 
   You can score 24 points for each of the lessons 1 to 7 by completing associated tasks (7 x 24 = 168).
 
