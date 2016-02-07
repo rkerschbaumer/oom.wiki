@@ -10,7 +10,7 @@
 
   As this is a hands-on course, you will immediately dive into C# programming, and as an added bonus, you will also become familiar with modern cooperative software development practices, like distributed source control, issue tracking, wiki-based project documentation and continuous integration. 
 
-# Grading
+## Grading
 
   You can score 7 x 24 points for the first 7 lessons by completing tasks (168 points total).
 
@@ -19,7 +19,7 @@
   Therefore you can score a total maximum of 336 points for OOD/OOP, which is exactly 50% of the complete OOM course.
   The other 50% can be scored in the OOA lessons.
 
-# Help and Feedback
+## Help and Feedback
 
   Use [the issue tracker](https://github.com/bicoom/oom/issues) for questions, suggestions, improvements, reporting of errors, or other feedback.
 
@@ -27,6 +27,10 @@
 
   Relevant content will be merged back into the [wiki](https://github.com/bicoom/oom/wiki)
   and will be rewarded with **bonus points** for your score.
+
+# First Steps in C# (for C programmers)
+
+  See [lesson1/Program.cs](https://github.com/bicoom/oom/blob/master/lessons/lesson1/lesson1/Program.cs).
 
 # Tasks
 
