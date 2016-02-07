@@ -12,7 +12,7 @@
 
 # Grading (Benotung)
 
-  You can score 24 points for each of the lessons 1 to 7 by completing the associated tasks (7 x 24 = 168).
+  You can score 24 points for each of the lessons 1 to 7 by completing associated tasks (7 x 24 = 168).
 
   In lesson 8 there will be a final evaluation of all your work, where you can score an additional 168 points.
 
