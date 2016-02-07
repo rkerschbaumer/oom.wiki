@@ -23,8 +23,9 @@
 
   Use [the issue tracker](https://github.com/bicoom/oom/issues) for questions, suggestions, improvements, reporting of errors, or other feedback.
 
-  Help out your colleagues by answering and commenting issues.
-  Relevant content will be merged back into the [wiki](https://github.com/bicoom/oom/wiki) and will be rewarded with bonus points for your score.
+  Help out your colleagues by answering and commenting issues!
+
+  Relevant content will be merged back into the [wiki](https://github.com/bicoom/oom/wiki) and will be **rewarded with bonus points** for your score.
 
 # Tasks
 ## T1.1
