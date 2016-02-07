@@ -27,11 +27,11 @@
 
   * **on Windows only**
 
-    Visual Studio 2015 Community, https://www.visualstudio.com
+    Visual Studio 2015 Community (free), https://www.visualstudio.com
 
   * **on Windows, Linux or Mac OS X**
 
-    Xamarin Studio, http://www.monodevelop.com/download
+    Xamarin Studio (free), http://www.monodevelop.com/download
 
 ## T1.2
   install git
