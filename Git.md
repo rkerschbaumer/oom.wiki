@@ -1,0 +1,1 @@
+[git documentation](http://git-scm.com/doc)
