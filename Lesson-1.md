@@ -113,6 +113,21 @@ list1.Add("Hello World.");
 list2.Add(100);
 ```
 
+## Operators
+
+Almost all operators you know from C, also exist in C# - and there are some additional ones.
+See [C# Operators](https://msdn.microsoft.com/library/6a71f45d.aspx) for a detailed specification.
+
+A short list of operators
+
+  * `+ - * / %` (addition, subtraction, multiplication, division, modulo)
+  * `++ --` (increment, decrement)
+  * `<= < == != > >=` (less or equal, less, equal, not equal, greater, greater or equal)
+  * `&& || !` (logical and, or, negation)
+  * `& | ^ ~ << >>` (bitwise and, or, xor, complement, shift left, shift right)
+  * `= += -= ...` (assignment)
+  * `?:` (conditional operator)
+
 # Tasks
 
 ## T1.1
