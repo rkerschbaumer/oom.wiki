@@ -115,10 +115,7 @@ list2.Add(100);
 
 ## Operators
 
-Almost all operators you know from C, also exist in C# - and there are some additional ones.
-See [C# Operators](https://msdn.microsoft.com/library/6a71f45d.aspx) for a detailed specification.
-
-A short list of operators
+Most operators you know from C, also exist in C#:
 
   * `+ - * / %` (addition, subtraction, multiplication, division, modulo)
   * `++ --` (increment, decrement)
@@ -127,6 +124,97 @@ A short list of operators
   * `& | ^ ~ << >>` (bitwise and, or, xor, complement, shift left, shift right)
   * `= += -= ...` (assignment)
   * `?:` (conditional operator)
+
+[Full list of C# operators](https://msdn.microsoft.com/library/6a71f45d.aspx)
+
+## Statements
+
+### Selection
+
+```c#
+if (x > 100)
+{
+    Console.WriteLine ("x is greater than 100");
+}
+else
+{
+    Console.WriteLine ("x is NOT greater than 100");
+}
+```
+
+```c#
+switch (a)
+{
+    case 0:
+        Console.WriteLine("a is 0");
+        break;
+    case 5:
+        Console.WriteLine("a is 5");
+        break;
+    default:
+        Console.WriteLine("a is something else");
+        break;
+}
+```
+
+[Specification](https://msdn.microsoft.com/library/676s4xab.aspx)
+
+### Iteration
+
+```c#
+for (var i = 0; i < xs.Length; i++)
+{
+    Console.WriteLine(i);
+}      
+```
+
+```c#
+while (a < 100)
+{
+    Console.WriteLine($"a = {a}");
+    a *= 2;
+}
+```
+
+```c#
+do
+{
+    Console.WriteLine($"a = {a}");
+    a /= 2;
+} while (a > 5);
+```
+
+```c#
+foreach (var s in list1)
+{
+    Console.WriteLine(s);
+}
+```
+
+[Specification](https://msdn.microsoft.com/library/32dbftby.aspx)
+
+### Exception Handling
+
+```c#
+try
+{
+    Console.WriteLine("Hello");
+    throw new Exception("Something happened!");
+    Console.WriteLine("World");
+}
+catch (Exception e)
+{
+    Console.WriteLine("Error: " + e.Message);
+}
+```
+
+Output:
+```
+Hello
+Error: Something happened!
+```
+
+[Specification](https://msdn.microsoft.com/en-us/library/s7fekhdy.aspx)
 
 # Tasks
 
