@@ -99,9 +99,21 @@ var xs = new [] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
 In the second example, the type of `xs` is still `int[]`, we simply did not have to write down the obvious.
 While this is a trivial example, we will later see that for more complex types, this leads to much cleaner and more succinct code.
 
-# Tasks
+## Data Structures and Generics
 
-  ... to be completed for lesson 2!
+Generics allow to re-use the same implementation (e.g. of a data structure) for different data types, by using  placeholders (type parameters). Only when such a data structure is created, the concrete data type(s) that should be inserted are supplied.
+
+Type parameters are listed in angular brackets.
+For example, the standard data structure `List<T>` can be used as follows:
+
+```c#
+var list1 = new List<string> { "This", "is", "a", "list", "of", "strings", "!" };
+var list2 = new List<int> { 10, 20, 30, 40, 50, 60, 70, 80, 90 };
+list1.Add("Hello World.");
+list2.Add(100);
+```
+
+# Tasks
 
 ## T1.1
   install C#
