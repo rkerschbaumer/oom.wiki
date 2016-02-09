@@ -34,6 +34,6 @@
 
 [Commit and Push](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Commit-Push)
 
-### Xamarin Studio
+### Xamarin Studio, Visual Studio 2015 Community
 
 [Create Project](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World)
