@@ -1,5 +1,5 @@
 # Tasks
-Extend your project (`<your-oom-repository>/tasks/T2`).
+Extend your project (`<your-oom-repository>/tasks/Task2`).
 
 ## T4.1
   * Add the Newtonsoft.JSON package to your project.
