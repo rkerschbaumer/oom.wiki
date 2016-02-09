@@ -1,9 +1,9 @@
 # Tasks
 
 ## T2.1
-  Create a new project named "T2" in `<your-oom-repository>/tasks/T2`.
+  Create a new project named "Task2" in `<your-oom-repository>/tasks/Task2`.
 
-  See [Walkthrough - Hello World](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World) (but use "T2" instead of "T1.6" as project name).
+  See [Walkthrough - Hello World](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World) (but use "Task2" instead of "Task1" as project name).
 
 ## T2.2
   * Invent and implement your own class similar to the [Book](https://github.com/bicoom/oom/blob/master/lessons/lesson2/lesson2/Book.cs) class we created in lesson 2. There are no restrictions - think about your hobbies, your environment, your job ...
@@ -24,4 +24,4 @@
 
 ## Checklist for Lesson 3
   1. be prepared to log in to your github account ...
-  2. and present your project in the `tasks/T2` folder
+  2. and present your project in the `tasks/Task2` folder
