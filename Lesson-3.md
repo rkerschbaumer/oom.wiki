@@ -1,5 +1,5 @@
 # Tasks
-Extend your project (`<your-oom-repository>/tasks/T2`) you started last time.
+Extend your project (`<your-oom-repository>/tasks/Task2`) you started last time.
 
 ## T3.1
   * Invent and implement an **interface** similar to the [IItem](https://github.com/bicoom/oom/blob/master/lessons/lesson3/lesson3/IItem.cs) interface we created in lesson 3.
