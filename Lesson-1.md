@@ -229,10 +229,6 @@ Error: Something happened!
 
   When installing on **Windows** please see [Walkthrough - Windows Git Install](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Install-Windows) for correct options.
 
-  * **[optional] Windows Shell Extension**
-
-  https://tortoisegit.org
-
 ## T1.3
   register a github account at https://github.com
 
