@@ -249,6 +249,11 @@ Error: Something happened!
 
   See [Walkthrough - Hello World](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World)
   
+## T1.7
+  Finally, commit your changes (new project) to your local git repository, and push your local commit(s) to your github repository.
+
+  See [Walkthrough - Git Commit and Push](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Commit-Push)
+
 ## Checklist for Lesson 2
   1. be prepared to log in to your github account ...
   2. and show the *Hello World* project in the `tasks/Task1` folder
