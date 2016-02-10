@@ -22,7 +22,7 @@ Book c = b; // both 'c' and 'b' now reference the same Book object in memory
             // 'c' is NOT a copy of 'b'
 ```
 
-In C you would use `Book * a = malloc(sizeof(Book));` to achieve the same thing.
+In the C programming language you would have used `Book * a = malloc(sizeof(Book))` to achieve the same thing.
 
 
 
