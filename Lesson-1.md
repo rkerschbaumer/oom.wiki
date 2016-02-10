@@ -210,7 +210,7 @@ Error: Something happened!
 # Tasks
 
 ## T1.1
-  install C#
+  Install C#.
 
   * **on Windows only**
 
@@ -221,32 +221,32 @@ Error: Something happened!
     Xamarin Studio (free), http://www.monodevelop.com/download
 
 ## T1.2
-  install git
+  Install git.
  
   See [Walkthrough - Git Install](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Install)
   
 ## T1.3
-  register a github account at https://github.com
+  Register a github account at https://github.com.
 
   See [Walkthrough - Sign Up Github](https://github.com/bicoom/oom/wiki/Walkthrough-Sign-Up-Github)
 
 ## T1.4
-  fork repository https://github.com/bicoom/oom
+  Fork repository https://github.com/bicoom/oom.
 
   See [Walkthrough - Fork Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Fork-Repository)
 
 ## T1.5
-  clone your forked **oom** repository to local machine
+  Clone your forked *oom repository* to local machine.
 
   See [Walkthrough - Clone Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Clone-Repository)
 
 ## T1.6
-  create a *Hello World* project in `<your-oom-repository>/tasks/Task1`
+  Create a *Hello World* project in `<your-oom-repository>/tasks/Task1`.
 
   See [Walkthrough - Hello World](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World)
   
 ## T1.7
-  Finally, commit your changes (new project) to your local git repository, and push your local commit(s) to your github repository.
+  Finally, commit your changes (the project you added) to your local git repository, and push your local commit(s) to your github repository.
 
   See [Walkthrough - Git Commit and Push](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Commit-Push)
 
