@@ -1,4 +1,4 @@
-# OO Fundamentals (I)
+# Fundamentals I
 
 ## Classes
 
