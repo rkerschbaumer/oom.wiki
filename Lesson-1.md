@@ -236,7 +236,7 @@ Error: Something happened!
   See [Walkthrough - Fork Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Fork-Repository)
 
 ## T1.5
-  clone your forked *oom* repository to local machine
+  clone your forked **oom** repository to local machine
 
   See [Walkthrough - Clone Repository](https://github.com/bicoom/oom/wiki/Walkthrough-Clone-Repository)
 
