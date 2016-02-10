@@ -2,7 +2,7 @@
 
 ## Classes
 
-A class is a construct that enables you to create your own custom types by grouping together variables and methods [1]. A class is like a blueprint. It defines the data and behavior of a type. This extends the concept of structs in C, which only allow you to group together variables (but not functions).
+A class is a construct that enables you to create your own custom types by grouping together variables and methods *[1]*. A class is like a blueprint. It defines the data and behavior of a type. This extends the concept of structs in C, which only allow you to group together variables (but not functions).
 
 ```C#
 class Book
@@ -13,7 +13,7 @@ class Book
 
 You can create **instances** (also called **objects**) of a class by using the `new` keyword.
 
-The `new` operator allocates and initializes memory and returns a **reference** [2] to the new object.
+The `new` operator allocates memory *[2]* and returns a **reference** *[3]* to the new object. It also initializes the object by calling a constructor (see below).
 
 ```C#
 Book a = new Book();
@@ -22,17 +22,17 @@ Book c = b; // both 'c' and 'b' now reference the same Book object in memory
             // 'c' is NOT a copy of 'b'
 ```
 
-In the C programming language you would have used `Book * a = malloc(sizeof(Book))` to achieve the same thing.
-
 A class can contain different kinds of members:
 * fields
 * properties
 * methods
 * constructors
  
-[1] In the object-oriented jargon, functions are called methods.
+*[1] In object-oriented jargon, functions are called methods.*
 
-[2] A reference is similar to a pointer in C, as you can assign a reference to multiple variables all referencing the same object. BUT, a reference is NOT a memory address - you cannot manipulate it, e.g. you cannot perform pointer arithmetic.
+*[2] In the C programming language you would use `Book * a = malloc(sizeof(Book))` to achieve the same thing.*
+
+*[3] A reference is similar to a pointer in C, as you can assign a reference to multiple variables all referencing the same object. BUT, a reference is NOT a memory address - you cannot manipulate it, and you cannot perform pointer arithmetic.*
 
 ### Visibility
 
