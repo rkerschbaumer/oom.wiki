@@ -1,4 +1,4 @@
-# C# for C Programmers - OO Fundamentals (I)
+# OO Fundamentals (I)
 
 ## Classes
 
