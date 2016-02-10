@@ -16,14 +16,13 @@ You can create **instances** (also called **objects**) of a class by using the `
 The `new` operator allocates memory *[2]* and returns a **reference** *[3]* to the new object. It also initializes the new object using a special kind of methods called constructors. Constructors will be explained in the next section.
 
 ```C#
-Book a = new Book();
-Book b = new Book();
-Book c = b; // both 'c' and 'b' now reference the same Book object in memory
-            // 'c' is NOT a copy of 'b'
+Book a = new Book("Real-Time Rendering", "978-1568814247", 78.95, Currency.EUR);
+Book b = new Book("The Hitchhiker's Guide to the Galaxy", "978-0345391803", 6.60, Currency.EUR);
+Book c = b; // both 'c' and 'b' reference the same Book object in memory; 'c' is NOT a copy of 'b'
 ```
 
 
-A class can contain different kinds of members:
+A class contains different kinds of members:
 * fields
 * properties
 * methods
@@ -51,9 +50,9 @@ There are also additional types of visibility, like `protected` or `internal`, w
 
 ### Visibility
 
-## Encapsulation
-
 ## Enums
+
+## Structs
 
 # Tasks
 
