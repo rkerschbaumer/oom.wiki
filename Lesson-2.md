@@ -1,3 +1,63 @@
+# C# for C Programmers - OO Fundamentals (I)
+
+## Classes
+
+A class is a construct that enables you to create your own custom types by grouping together variables and methods [1]. A class is like a blueprint. It defines the data and behavior of a type. This extends the concept of structs in C, which only allow you to group together variables (but not functions).
+
+```C#
+class Book
+{
+    ...
+}
+```
+
+You can create **instances** (also called **objects**) of a class by using the `new` keyword.
+
+The `new` operator allocates and initializes memory and returns a **reference** [2] to the new object.
+
+```C#
+Book a = new Book();
+Book b = new Book();
+```
+
+In C you would use `Book * a = malloc(sizeof(Book));` to achieve the same thing.
+
+
+
+```C#
+Book c = a; // c now references the same book as a
+```
+
+A class can contain different kinds of members:
+* fields
+* properties
+* methods
+* constructors
+ 
+[1] In the object-oriented jargon, functions are called methods.
+
+[2] A reference is similar to a pointer in C, as you can assign a reference to multiple variables all referencing the same object. BUT, a reference is NOT a memory address - you cannot manipulate it, e.g. you cannot perform pointer arithmetic.
+
+### Visibility
+
+Each member is marked with a visibility (`public` or `private`), which determines if the member can be used from code outside the class (public) or only from code inside the class (private).
+
+There are also additional types of visibility, like `protected` or `internal`, which are useful in more advanced scenarios, like class inheritance, or when creating libraries.
+
+### Fields
+
+### Properties
+
+### Constructors
+
+### Methods
+
+### Visibility
+
+## Encapsulation
+
+## Enums
+
 # Tasks
 
 ## T2.1
