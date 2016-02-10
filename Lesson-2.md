@@ -13,7 +13,7 @@ class Book
 
 You can create **instances** (also called **objects**) of a class by using the `new` keyword.
 
-The `new` operator allocates memory *[2]* and returns a **reference** *[3]* to the new object. It also initializes the object by calling a constructor (see below).
+The `new` operator allocates memory *[2]* and returns a **reference** *[3]* to the new object. It also handles initialization of the new object (which will be explained later).
 
 ```C#
 Book a = new Book();
