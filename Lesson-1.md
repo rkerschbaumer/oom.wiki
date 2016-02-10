@@ -223,12 +223,8 @@ Error: Something happened!
 ## T1.2
   install git
  
-  * **on Windows, Linux or Mac OS X**
-
-  http://git-scm.com/downloads
-
-  When installing on **Windows** please see [Walkthrough - Windows Git Install](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Install-Windows) for correct options.
-
+  See [Walkthrough - Git Install](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Install)
+  
 ## T1.3
   register a github account at https://github.com
 
