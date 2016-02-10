@@ -13,7 +13,7 @@ class Book
 
 You can create **instances** (also called **objects**) of a class by using the `new` keyword.
 
-The `new` operator allocates memory *[2]* and returns a **reference** *[3]* to the new object. It also handles initialization of the new object (which will be explained later).
+The `new` operator allocates memory *[2]* and returns a **reference** *[3]* to the new object. It also initializes the new object using a special kind of methods called constructors. Constructors will be explained in the next section.
 
 ```C#
 Book a = new Book();
@@ -21,6 +21,7 @@ Book b = new Book();
 Book c = b; // both 'c' and 'b' now reference the same Book object in memory
             // 'c' is NOT a copy of 'b'
 ```
+
 
 A class can contain different kinds of members:
 * fields
@@ -34,6 +35,8 @@ A class can contain different kinds of members:
 
 *[3] A reference is similar to a pointer in C, as you can assign a reference to multiple variables all referencing the same object. BUT, a reference is NOT a memory address - you cannot manipulate it, and you cannot perform pointer arithmetic.*
 
+### Constructors
+
 ### Visibility
 
 Each member is marked with a visibility (`public` or `private`), which determines if the member can be used from code outside the class (public) or only from code inside the class (private).
@@ -43,8 +46,6 @@ There are also additional types of visibility, like `protected` or `internal`, w
 ### Fields
 
 ### Properties
-
-### Constructors
 
 ### Methods
 
