@@ -18,7 +18,8 @@ The `new` operator allocates and initializes memory and returns a **reference** 
 ```C#
 Book a = new Book();
 Book b = new Book();
-Book c = a; // both c and a now reference the same Book object in memory (c is NOT a copy).
+Book c = b; // both 'c' and 'b' now reference the same Book object in memory
+            // 'c' is NOT a copy of 'b'
 ```
 
 In C you would use `Book * a = malloc(sizeof(Book));` to achieve the same thing.
