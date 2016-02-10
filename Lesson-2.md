@@ -24,12 +24,6 @@ Book c = b; // both 'c' and 'b' now reference the same Book object in memory
 
 In the C programming language you would have used `Book * a = malloc(sizeof(Book))` to achieve the same thing.
 
-
-
-```C#
-Book c = a; // c now references the same book as a
-```
-
 A class can contain different kinds of members:
 * fields
 * properties
