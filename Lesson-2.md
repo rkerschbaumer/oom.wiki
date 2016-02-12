@@ -34,8 +34,6 @@ A class contains different kinds of members:
 
 *[3] A reference is similar to a pointer in C, as you can assign a reference to multiple variables all referencing the same object. BUT, a reference is NOT a memory address - you cannot manipulate it, and you cannot perform pointer arithmetic.*
 
-### Constructors
-
 ### Visibility
 
 Each member is marked with a visibility (`public` or `private`), which determines if the member can be used from code outside the class (public) or only from code inside the class (private).
@@ -44,15 +42,40 @@ There are also additional types of visibility, like `protected` or `internal`, w
 
 ### Fields
 
+Fields are used to store data. This is exactly the same concept as in C-structs.
+All fields should be private!
+As public fields can be written and read by anyone, they violate the **encapsulation principle**.
+This means that an object should guarantee, that its internal state is always consistent.
+This can only be achieved if all fields are private, and all object manipulation is performed via methods or properties, which ensure that only valid data enters or leaves the object.
+
+```C#
+public class Book
+{
+    private decimal m_price;
+}
+```
+
 ### Properties
 
 ### Methods
 
-### Visibility
-
-## Enums
+### Constructors
 
 ## Structs
+
+In C#, a struct is almost the same as a class.
+It has fields, properties and methods.
+In contrast to a class, a struct is a so-called **value type**.
+This means, that if a new instance of a struct is created, you do **not** get a reference to an object, but the value itself. When assigned to a variable, this value is copied. This is exactly the same behavior as with primitive types (e.g. `int`).
+
+```C#
+public struct Vector3d
+{
+    public double X;
+    public double Y;
+    public double Z;
+}
+```
 
 # Tasks
 
