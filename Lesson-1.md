@@ -44,6 +44,24 @@ double x = 123.456;
 bool b = true;
 ```
 
+### Primitive Types
+
+* **byte** (1-byte unsigned integer)
+* **sbyte** (1-byte signed integer)
+* **short** (2-byte signed integer)
+* **ushort** (2-byte unsigned integer)
+* **int** (4-byte signed integer)
+* **uint** (4-byte unsigned integer)
+* **long** (8-byte signed integer)
+* **ulong** (8-byte unsigned integer)
+* **float** (4-byte floating point)
+* **double** (8-byte floating point)
+* **decimal** (16-byte decimal value, exact arithmetic)
+* **bool** (true, false)
+* **char** (a single unicode character)
+* **string** (sequence of unicode characters)
+* **DateTime** (represents a date and/or a time)
+
 ## Console
 
 ```c#
