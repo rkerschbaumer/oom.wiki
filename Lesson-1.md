@@ -202,7 +202,7 @@ foreach (var s in list1)
 
 [Specification](https://msdn.microsoft.com/library/32dbftby.aspx)
 
-### Exception Handling
+## Exception Handling
 
 ```c#
 try
@@ -224,6 +224,26 @@ Error: Something happened!
 ```
 
 [Specification](https://msdn.microsoft.com/en-us/library/s7fekhdy.aspx)
+
+## Enums
+
+An enumeration that consists of a set of named constants.
+The same concept as in C.
+
+```C#
+enum Days { Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday };
+```
+
+```C#
+Days x = Day.Friday;
+
+if (x != Days.Tuesday)
+{
+    Console.WriteLine("Today is not Tuesday.");
+}
+```
+
+[Specification](https://msdn.microsoft.com/library/sbbt4032.aspx)
 
 # Tasks
 
