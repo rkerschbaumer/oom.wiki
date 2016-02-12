@@ -231,15 +231,13 @@ An enumeration that consists of a set of named constants.
 The same concept as in C.
 
 ```C#
-enum Days { Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday };
-```
-
-```C#
-Days x = Day.Friday;
-
-if (x != Days.Tuesday)
+enum Currency
 {
-    Console.WriteLine("Today is not Tuesday.");
+    EUR, 
+    USD,
+    GBP,
+    CHF,
+    JPY
 }
 ```
 
