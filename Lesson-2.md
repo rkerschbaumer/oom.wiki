@@ -191,7 +191,7 @@ public class OverloadExample
 ```
 
 
-### Static, Const and Readonly
+## Static, Const and Readonly
 
 You can use the `static` keyword to declare class variables, class properties and class methods.
 These only exists once for the class, and not for each object of that class.
@@ -249,15 +249,87 @@ public static class Console
 
 The `readonly` keyword can be used on fields. Assignments to such fields can only occur as part of the declaration or in a constructor in the same class ([C# Reference](https://msdn.microsoft.com/library/acdd6hb7.aspx)).
 
-#### Methods as Values
+## Methods as Values
 
-Methods can be treated as values. This means it is possible to assign a method to a variable, or to pass a method as an argument to a method.
+Methods can be treated as values. This means it is possible to assign a method to a variable, or to pass a method as an argument to a method. The type of such variables is one of the generic `Func` or `Action` types. For methods that do not return a value (`void`) you use `Action`, for non-void methods you use `Func`.
+
+For example
+* a method that takes a `string` and a `bool` and returns an `int` has type `Func<string, bool, int>`. Please observe, that the return type is always the last type parameter.
+* a method that takes a string and returns nothing (`void`) is of type `Action<string>`
 
 ```C#
+// assign the Math.Sin method to variable f
+Func<double, double> f = Math.Sin;
+// compute the sine of Pi
+var x = f(Math.PI);
 
+// assign the Console.WriteLine method to variable log
+Action<string> log = Console.WriteLine;
+// use log to print to the console
+log("Hello World!");
 ```
 
-Arrow functions are a very succinct way of writing unnamed methods.
+## Unnamed Methods
+
+Imagine that you would like to implement a method, that will copy an array of doubles and apply a user-specified computation to each element.
+
+For example, imagine you have an array of angles and would like to compute an array of the corresponding sines and another array with the corresponding cosines.
+
+A simple implementation of such a method could look like this:
+
+```C#
+public static double[] Map(double[] data, Func<double, double> computation)
+{
+    var result = new double[data.Length];
+    for (var i = 0; i < data.Length; i++)
+    {
+        result[i] = computation(data[i]);
+    }
+    return result;
+}
+```
+
+Now you can
+
+```C#
+var angles = new double[] { 0.0, 22.5, 45.0, 90.0, 180.0, 360.0 };
+var sines = Map(angles, Math.Sin);
+var cosines = Map(angles, Math.Cos);
+```
+
+Let's say you now discover that the angles are specified in degrees and not in radians. Since `Math.Sin` and `Math.Cos` expect their input in radians, we will first have to convert the angles from degrees to radians.
+
+We now could implement such a conversion function
+
+```C#
+public static double DegreesToRadians(double degrees)
+{
+    return degrees * Math.PI / 180;
+}
+```
+
+and then use it with our Map method
+
+```C#
+var angles = new double[] { 0.0, 22.5, 45.0, 90.0, 180.0, 360.0 };
+var radians = Map(angles, DegreesToRadians);
+var sines = Map(radians, Math.Sin);
+var cosines = Map(radians, Math.Cos);
+```
+
+Of course, when we often use the Map method with tiny computations, it is quite absurd to implement a complete method for every small computation.
+The code would be much more succinct, if we could simply write the computation as part of the `Map` method call.
+
+The solution to this problem is to use **unnamed methods** (also called **anonymous functions** or **lambdas**, which is short for **lambda expressions**). [C# Reference](https://msdn.microsoft.com/library/bb397687.aspx).
+
+Using this *lambda* notation, the above example can be rewritten as:
+
+```C#
+var angles = new double[] { 0.0, 22.5, 45.0, 90.0, 180.0, 360.0 };
+var radians = Map(angles, degrees => degrees * Math.PI / 180);
+var sines = Map(radians, Math.Sin);
+var cosines = Map(radians, Math.Cos);
+```
 
 ## Structs
 
