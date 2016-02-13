@@ -121,7 +121,7 @@ If a property should appear read-only from outside the class, but should be writ
 public decimal Price { get; private set; }
 ```
 
-### Methods and Constructors
+### Methods
 
 In object-oriented languages **functions** are called **methods**.
 
@@ -148,8 +148,10 @@ public class Rectangle
 
 There are no global methods outside of class declarations.
 
-**Constructors** are special methods used to initialize objects of a class and are automatically called when an object is created with the `new` keyword.
-A constructor is always named the same as its containing class and in contrast to normal methods it has no return type.
+#### Constructors
+
+Constructors are special methods used to initialize objects of a class and are automatically called when an object is created with the `new` keyword.
+A constructor is always named the same as its containing class and in contrast to normal methods no return type is specified.
 
 ```C#
 public class Rectangle
@@ -173,6 +175,19 @@ public class Rectangle
 ```C#
 Rectangle a = new Rectangle(12.5, 6.3);
 Rectangle b = new Rectangle(-1.0, 2.0); // throws an exception, no object is created
+```
+
+#### Method Overloading
+
+It is possible to specify multiple methods with the same name, but different arguments.
+
+```C#
+public class OverloadExample
+{
+    public void Test(int x) { /* ... */ }
+    public void Test(string s) { /* ... */ }
+    public void Test(int x, int y) { /* ... */ }
+}
 ```
 
 ## Structs
