@@ -235,7 +235,9 @@ public static class Math
 
     /* ... */
 }
+```
 
+```C#
 public static class Console
 {
     public static void WriteLine(string value)
@@ -252,13 +254,8 @@ The `readonly` keyword can be used on fields. Assignments to such fields can onl
 Methods can be treated as values. This means it is possible to assign a method to a variable, or to pass a method as an argument to a method.
 
 ```C#
-public class Program
-{
-    public
-}
-```
 
-## Arrow Functions
+```
 
 Arrow functions are a very succinct way of writing unnamed methods.
 
