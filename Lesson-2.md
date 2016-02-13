@@ -441,7 +441,7 @@ namespace MyProject
     {
         static void Main(string[] args)
         {
-            var x = Sin(0.5); // instead of Math.Sin
+            var x = Sin(0.5); // instead of Math.Sin(0.5)
         }
     }
 }
