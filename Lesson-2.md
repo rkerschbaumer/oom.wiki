@@ -465,6 +465,26 @@ public struct Vector3d
 When used to encapsulate a set of values, then fields are often made public, like in the example above.
 This is in contrast to classes, where fields should always be kept private.
 
+# Toolkit
+
+In this section we will explore some useful classes, which are available out-of-the-box, like `Console`, or `Math`.
+
+For example, what can we do if we would like to download some data from the web?
+
+## System.Net.WebClient
+
+Let's download the text of the wiki page you are reading right now.
+
+And print it to the console.
+
+```C#
+var webclient = new System.Net.WebClient();
+var url = "https://github.com/bicoom/oom/wiki/Lesson-2.md";
+var text = webclient.DownloadString(url);
+Console.WriteLine(text);
+```
+Done.
+
 # Tasks
 
 ## T2.1
