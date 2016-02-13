@@ -101,21 +101,14 @@ Omitting the **get** block creates a write-only property.
 
 ```C#
 // write-only
-public decimal Price
-{
-    set
-    {
-        if (value < 0) throw new Exception("Price must not be negative.");
-        m_price = value;
-    }
-}
+public decimal Price { set { /* your code */ } }
 ```
 
-When no additional logic is required you can use auto-implemented properties, where the compiler automatically creates a backing field for the property.
+When no additional logic is required you can use auto-implemented properties, where the compiler automatically creates a backing field for the property. While this basically acts like a public field, it is still a property, and you can replace the get/set with a real implementation later, without changing the public signature of the class.
 
 ```C#
-// read-only auto-implemented property
-public decimal Price { get; }
+// auto-implemented property
+public decimal Price { get; set; }
 ```
 
 If a property should appear read-only from outside the class, but should be writable from inside the class, you can use the following pattern:
@@ -125,6 +118,8 @@ public decimal Price { get; private set; }
 ```
 
 ### Methods
+
+
 
 ### Constructors
 
