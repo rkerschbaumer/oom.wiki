@@ -271,6 +271,37 @@ log("Hello World!");
 
 ## Unnamed Methods
 
+Unnamed methods are also called **anonymous functions** or **lambda expressions**, and are a very succinct way of writing methods in-place for a variable assignment or as an argument to a method call
+([C# Reference](https://msdn.microsoft.com/library/bb397687.aspx)).
+
+The syntax is `(<argument list>) => { <method body> }`, e.g.
+
+```C#
+Func<int, int> sqr = (int x) => { return x * x; }
+Console.WriteLine("The square of 5 is {0}.", sqr(5));
+```
+
+Instead of `(int x) => { return x * x; }`, we can also write
+
+```C#
+(x) => { return x * x; }
+```
+
+because the compiler can automatically infer that `x` is of type `int`.
+
+If there is only a single argument, we can also remove the parentheses
+
+```C#
+x => { return x * x; }
+```
+
+and if the method body can be written as a single expression, we can remove the curly braces and the return statement, and simply write
+
+```C#
+x => x * x
+```
+
+### Motivation and Example Usage
 Imagine that you would like to implement a method, that will copy an array of doubles and apply a user-specified computation to each element.
 
 For example, imagine you have an array of angles and would like to compute an array of the corresponding sines and another array with the corresponding cosines.
@@ -299,36 +330,10 @@ var cosines = Map(angles, Math.Cos);
 
 Let's say you now discover that the angles are specified in degrees and not in radians. Since `Math.Sin` and `Math.Cos` expect their input in radians, we will first have to convert the angles from degrees to radians.
 
-We now could implement such a conversion function
+Instead of implementing a complete method just to pass it to the `Map` call, we can use lambda notation.
 
 ```C#
-public static double DegreesToRadians(double degrees)
-{
-    return degrees * Math.PI / 180;
-}
-```
-
-and then use it with our Map method
-
-```C#
-var angles = new double[] { 0.0, 22.5, 45.0, 90.0, 180.0, 360.0 };
-var radians = Map(angles, DegreesToRadians);
-var sines = Map(radians, Math.Sin);
-var cosines = Map(radians, Math.Cos);
-```
-
-Of course, when we often use the Map method with tiny computations, it is quite absurd to implement a complete method for every small computation.
-The code would be much more succinct, if we could simply write the computation as part of the `Map` method call.
-
-The solution to this problem is to use **unnamed methods** (also called **anonymous functions** or **lambdas**, which is short for **lambda expressions**). [C# Reference](https://msdn.microsoft.com/library/bb397687.aspx).
-
-Using this *lambda* notation, the above example can be rewritten as:
-
-```C#
-var angles = new double[] { 0.0, 22.5, 45.0, 90.0, 180.0, 360.0 };
 var radians = Map(angles, degrees => degrees * Math.PI / 180);
-var sines = Map(radians, Math.Sin);
-var cosines = Map(radians, Math.Cos);
 ```
 
 ## Structs
