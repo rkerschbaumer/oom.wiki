@@ -190,6 +190,78 @@ public class OverloadExample
 }
 ```
 
+
+### Static, Const and Readonly
+
+You can use the `static` keyword to declare class variables, class properties and class methods.
+These only exists once for the class, and not for each object of that class.
+Therefore you also access them via the class name, and not an object of that class.
+
+Great examples for this are the `Console` and `Math` classes.
+All fields, properties and methods defined in these classes are static.
+
+For example
+
+```C#
+Console.WriteLine("Hello World!");
+```
+
+or
+
+```C#
+var radius = 2.5;
+var area = 2 * radius * Math.PI;
+```
+
+You can even mark a class as `static`.
+
+A static class
+* can only contain static members
+* can not be instantiated (no objects of this class can be created)
+
+You use the `const` keyword to declare a constant field or a constant local. Constant fields and locals aren't variables and may not be modified ([C# Reference](https://msdn.microsoft.com/library/e6w8fe1b.aspx)).
+
+Examples from the standard libraries
+
+```C#
+public static class Math
+{
+    public const double PI = 3.1415926535897931;
+
+    public static double Sin(double a)
+    {
+        /* ... */
+    }
+
+    /* ... */
+}
+
+public static class Console
+{
+    public static void WriteLine(string value)
+    {
+        /* ... */
+    }
+}
+```
+
+The `readonly` keyword can be used on fields. Assignments to such fields can only occur as part of the declaration or in a constructor in the same class ([C# Reference](https://msdn.microsoft.com/library/acdd6hb7.aspx)).
+
+#### Methods as Values
+
+Methods can be treated as values. This means it is possible to assign a method to a variable, or to pass a method as an argument to a method.
+
+```C#
+public class Program
+{
+    public
+}
+```
+
+## Arrow Functions
+
+Arrow functions are a very succinct way of writing unnamed methods.
+
 ## Structs
 
 Like classes, structs can have fields, properties and methods.
