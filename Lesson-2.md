@@ -121,11 +121,59 @@ If a property should appear read-only from outside the class, but should be writ
 public decimal Price { get; private set; }
 ```
 
-### Methods
+### Methods and Constructors
 
-Methods are functions that manipulate an objects data members.
+In object-oriented languages **functions** are called **methods**.
 
-### Constructors
+The syntax is identical to C functions: `<return-type> <name>(<argument-list>) { /* implementation */ }`
+
+Methods are always part of a class declaration and are invoked on objects of that class.
+
+```C#
+public class Rectangle
+{
+    private double width, height;
+
+    public double ComputeArea()
+    {
+        return Width * Height;
+    }
+
+    public double ComputeCircumference()
+    {
+        return 2 * (Width + Height);
+    }
+}
+```
+
+There are no global methods outside of class declarations.
+
+**Constructors** are special methods used to initialize objects of a class and are automatically called when an object is created with the `new` keyword.
+A constructor is always named the same as its containing class and in contrast to normal methods it has no return type.
+
+```C#
+public class Rectangle
+{
+    private double width, height;
+
+    // Constructor.
+    public Rectangle(double newWidth, double newHeight)
+    {
+        if (newWidth < 0) throw new ArgumentOutOfRangeException("Width must not be negative.");
+        if (newHeight < 0) throw new ArgumentOutOfRangeException("Height must not be negative.");
+
+        width = newWidth;
+        height = newHeight;
+    }
+
+    /* ... */
+}
+```
+
+```C#
+Rectangle a = new Rectangle(12.5, 6.3);
+Rectangle b = new Rectangle(-1.0, 2.0); // throws an exception, no object is created
+```
 
 ## Structs
 
