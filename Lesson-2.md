@@ -40,6 +40,10 @@ Each member is marked with a visibility (`public` or `private`), which determine
 
 There are also additional types of visibility, like `protected` or `internal`, which are useful in more advanced scenarios, like class inheritance, or when creating libraries.
 
+Visibility is only relevant for code outside of a class.
+For all code inside a class, visibility is of no concern.
+All fields, properties and methods are always fully accessible.
+
 ### Fields
 
 Fields are used to store data. This is exactly the same concept as in C-structs.
@@ -119,7 +123,7 @@ public decimal Price { get; private set; }
 
 ### Methods
 
-
+Methods are functions that manipulate an objects data members.
 
 ### Constructors
 
