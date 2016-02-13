@@ -296,7 +296,7 @@ If there is only a single argument, we can also remove the parentheses
 x => { return x * x; }
 ```
 
-and if the method body can be written as a single expression, we can remove the curly braces and the return statement, and simply write
+and, if the method body can be written as a single expression, we can remove the curly braces and the return statement altogether, and simply write
 
 ```C#
 x => x * x
@@ -395,7 +395,7 @@ namespace HumanResources
 }
 ```
 
-In the above example, the **fully qualified type names** of all classes are
+In the above example, the **fully qualified type name** of each class is
 * `Shop.Items.Book`
 * `Shop.Items.GiftCard`
 * `Shop.Billing.Order`
