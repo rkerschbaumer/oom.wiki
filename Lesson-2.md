@@ -57,6 +57,73 @@ public class Book
 
 ### Properties
 
+Properties appear like public fields, but have special methods to set and/or get the property's value.
+
+```C#
+public class Book
+{
+    private decimal m_price;
+
+    public decimal Price
+    {
+        get // this code is executed when the value of a property is read
+        {
+            return m_price;
+        }
+        set // this code is executed when a value is assigned to the property
+        {
+            // the keyword 'value' represents the value that is assigned
+            if (value < 0) throw new Exception("Price must not be negative.");
+            m_price = value;
+        }
+    }
+}
+```
+
+It is possible to omit the **set** block to create read-only properties.
+
+```C#
+// read-only
+public decimal Price
+{
+    get { return m_price; }
+}
+```
+
+If the return value of a read-only property can be written as a single expression, you can also use the more compact arrow-notation: 
+
+```C#
+// read-only
+public decimal Price => m_price;
+```
+
+Omitting the **get** block creates a write-only property.
+
+```C#
+// write-only
+public decimal Price
+{
+    set
+    {
+        if (value < 0) throw new Exception("Price must not be negative.");
+        m_price = value;
+    }
+}
+```
+
+When no additional logic is required you can use auto-implemented properties, where the compiler automatically creates a backing field for the property.
+
+```C#
+// read-only auto-implemented property
+public decimal Price { get; }
+```
+
+If a property should appear read-only from outside the class, but should be writable from inside the class, you can use the following pattern:
+
+```C#
+public decimal Price { get; private set; }
+```
+
 ### Methods
 
 ### Constructors
