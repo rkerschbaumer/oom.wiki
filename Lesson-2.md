@@ -63,10 +63,9 @@ public class Book
 
 ## Structs
 
-In C#, a struct is almost the same as a class.
-It has fields, properties and methods.
-In contrast to a class, a struct is a so-called **value type**.
-This means, that if a new instance of a struct is created, you do **not** get a reference to an object, but the value itself. When assigned to a variable, this value is copied. This is exactly the same behavior as with primitive types (e.g. `int`).
+Like classes, structs can have fields, properties and methods.
+Unlike classes, structs are **value types**.
+This means, that when you create a new instance of a struct, you do not get a reference, but the value itself, which is the same behavior as with primitive types (e.g. `int`).
 
 ```C#
 public struct Vector3d
@@ -76,6 +75,9 @@ public struct Vector3d
     public double Z;
 }
 ```
+
+When used to encapsulate a set of values, then fields are often made public, like in the example above.
+This is in contrast to classes, where fields should always be kept private.
 
 # Tasks
 
