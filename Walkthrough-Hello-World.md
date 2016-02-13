@@ -4,27 +4,27 @@
 
 2. Click *New Solution ...*
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldxamarin0.png)
+  [[images/helloworldxamarin0.png]]
 
 3. Choose Other/.NET/Console Project and click *Next*
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldxamarin1.png)
+  [[images/helloworldxamarin1.png]]
 
 4. Choose the *tasks* folder inside your *oom* repository for location and click *Create*
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldxamarin2.png)
+  [[images/helloworldxamarin2.png]]
 
 5. You have created a Hello World console application.
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldxamarin3.png)
+  [[images/helloworldxamarin3.png]]
 
 6. Start the program using *Run/Start Without Debugging*, or hit *Ctrl+F5*
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldxamarin4.png)
+  [[images/helloworldxamarin4.png]]
 
 7. You have successfully run your program.
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldxamarin5.png)
+  [[images/helloworldxamarin5.png]]
 
 8. Finally, commit your work to your repository.
 
@@ -37,23 +37,23 @@
 
 2. Click *New Project ...*
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldvisualstudio0.png)
+  [[images/helloworldvisualstudio0.png]]
 
 3. Choose Templates/Visual C#/Windows/Console Application, enter the name of your project, select the *tasks* folder inside your *oom* repository for location and click *Ok*.
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldvisualstudio1.png)
+  [[images/helloworldvisualstudio1.png]]
 
 4. You have created a Hello World console application.
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldvisualstudio2.png)
+  [[images/helloworldvisualstudio2.png]]
 
 6. Start the program using *Debug/Start Without Debugging*, or hit *Ctrl+F5*
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldvisualstudio3.png)
+  [[images/helloworldvisualstudio3.png]]
 
 7. You have successfully run your program.
 
-  ![](https://github.com/bicoom/oom/blob/master/wiki/lesson1/helloworldvisualstudio4.png)
+  [[images/helloworldvisualstudio4.png]]
 
 8. Finally, commit your work to your repository.
 
