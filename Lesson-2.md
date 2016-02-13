@@ -277,7 +277,8 @@ Unnamed methods are also called **anonymous functions** or **lambda expressions*
 The syntax is `(<argument list>) => { <method body> }`, e.g.
 
 ```C#
-Func<int, int> sqr = (int x) => { return x * x; }
+Func<int, int> sqr;
+sqr = (int x) => { return x * x; }
 Console.WriteLine("The square of 5 is {0}.", sqr(5));
 ```
 
