@@ -335,6 +335,36 @@ Instead of implementing a complete method just to pass it to the `Map` call, we 
 ```C#
 var radians = Map(angles, degrees => degrees * Math.PI / 180);
 ```
+Finally, we can generalize our method to not only work on double arrays, but arrays of any type, using a generic function with type parameters.
+
+```C#
+public static R[] Map<T, R>(T[] data, Func<T, R> computation)
+{
+    var result = new R[data.Length];
+    for (var i = 0; i < data.Length; i++)
+    {
+        result[i] = computation(data[i]);
+    }
+    return result;
+}
+```
+
+As you can see, our generalized version can now even map an array of one type (`T[] data`) to an array of another type (`R[]`), since the computation method takes a value of type `T` and returns a value of type `R`.
+
+Now we can do the following
+
+```C#
+var strings = new [] { "Hello", " ", "World", "!" };
+var lengths = Map(strings, s => s.Length);
+```
+
+or
+
+```C#
+var integers = new [] { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
+var cubes = Map(strings, x => x * x * x);
+```
+.
 
 ## Structs
 
