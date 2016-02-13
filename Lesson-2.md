@@ -366,6 +366,87 @@ var cubes = Map(strings, x => x * x * x);
 ```
 .
 
+## Using Namespaces
+
+Like classes encapsulate logically related data and methods, namespaces can be used to group together multiple logically related classes. This is a useful and necessary feature for large or very large projects. Namespaces can even contain other namespaces and create a hierarchy.
+
+For example
+
+```C#
+namespace Shop
+{
+    namespace Items
+    {
+        public class Book { /* ... */ }
+        public class GiftCard { /* ... */ }
+    }
+
+    namespace Billing
+    {
+        public class Order { /* ... */ }
+        public class Receipt { /* ... */ }
+    }
+}
+
+namespace HumanResources
+{
+    class Employee { /* ... */ }
+}
+```
+
+In the above example, the **fully qualified type names** of all classes are
+* `Shop.Items.Book`
+* `Shop.Items.GiftCard`
+* `Shop.Billing.Order`
+* `Shop.Billing.Receipt`
+* `HumanResources.Employee`
+
+All code in a namespace can use all the types in the same namespace without qualification, e.g. code in `Book` can simply say `GiftCard`.
+ 
+Code that needs to use types from a different namespace needs to use qualified names, e.g. if code in the `Order` class needs to use the `Book` class, it has to say `Items.Book`. If code in the `Employee` class needs to use the `GiftCard` class, it has to say `Shop.Items.GiftCard`.
+
+In order to avoid using qualified names, you can use the `using` statement.
+
+```C#
+using Shop.Items;
+using Shop.Billing;
+
+namespace WebShop
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Book a;  // instead of Shop.Items.Book
+            Order b; // instead of Shop.Billing.Order
+            
+            // but
+            HumanResources.Employee c;
+        }
+    }
+}
+```
+
+The `using` statement even works for static classes.
+For example, `Math` is a static class declared in namespace `System`.
+If you have code that heavily uses math functions, you could do the following:
+
+```C#
+using System;
+using static System.Math;
+
+namespace MyProject
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            var x = Sin(0.5); // instead of Math.Sin
+        }
+    }
+}
+```
+
 ## Structs
 
 Like classes, structs can have fields, properties and methods.
