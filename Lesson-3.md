@@ -20,7 +20,7 @@ Action<string> log = Console.WriteLine;
 log("Hello World!");
 ```
 
-## Unnamed Methods
+### Unnamed Methods
 
 Unnamed methods are also called **anonymous functions** or **lambda expressions**, and are a very succinct way of writing methods in-place for a variable assignment or as an argument to a method call
 ([C# Reference](https://msdn.microsoft.com/library/bb397687.aspx)).
@@ -53,7 +53,7 @@ and, if the method body can be written as a single expression, we can remove the
 x => x * x
 ```
 
-### Motivation and Example Usage
+### Examples
 Imagine that you would like to implement a method, that will copy an array of doubles and apply a user-specified computation to each element.
 
 For example, imagine you have an array of angles and would like to compute an array of the corresponding sines and another array with the corresponding cosines.
@@ -118,6 +118,11 @@ var cubes = Map(strings, x => x * x * x);
 ```
 .
 
+## Inheritance
+
+## Interfaces
+
+## Polymorphism
 
 # Tasks
 Extend your project (`<your-oom-repository>/tasks/Task2`) you started last time.
