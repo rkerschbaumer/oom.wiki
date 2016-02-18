@@ -170,13 +170,87 @@ class Customer : Person
 }
 ```
 
+You can also say, that `Customer` **IS A ** `Person`. Any code that uses a `Person` object will also work with a `Customer` object (or any other sub-type). Since `Customer` inherits everything from it's base class `Person`, a `Customer` object can do (at least) everything a `Person` object can. Therefore, objects of a type T can always be substituted with objects of any sub-type of T.
+
+```C#
+Person x = new Person("Alice", new DateTime(1984, 2, 23));
+Person y = new Customer("Bob", new DateTime(1993, 5, 17), 999123);
+```
+
+In the above example, variable `y` is assigned a `Customer` object, although `y` is of type `Person`.
+This is no error, since a `Customer` object also **IS A** `Person` object.
+You can say `y.Name`, `y.DateOfBirth` and `y.HasBirthday`, but not `y.CustomerId`.
+
 Private members of the base class are inherited, but are invisible to the child class.
 They are initialized by calling a constructor from the base class via `: base(...)`.
-This pattern guarantees, that encapsulation is also maintained across inheritance hierarchies.
+This pattern guarantees, that encapsulation is also maintained across inheritance hierarchies [1].
+
+[1] *There also exists a special visibility called `protected`, which basically means `public` inside sub-classes, and `private` for everything else. NEVER USE `protected` since it clearly violates the encapsulation principle and is usually regarded as bad design.*
 
 ### Abstract Classes
 
-### Abstract Methods, Virtual Methods, and Method Overriding
+If a base class is not intended to be instantiated, but only to hand down common functionality to sub-classes, then it should be marked as `abstract`. No objects can be created from an abstract class.
+
+
+```C#
+abstract class C { ... }
+
+...
+
+var c = new C(); // compile error
+```
+
+### Virtual Methods
+
+Methods can be marked as `virtual`, which allows a sub-class to **override** the method.
+Overriding an inherited method means to replace the method with a different implementation.
+
+```C#
+class A
+{
+    public virtual void Print()
+    {
+        Console.WriteLine("Hello World!");
+    }
+}
+
+class B : A
+{
+}
+
+class C : A
+{
+    public override void Print()
+    {
+        Console.WriteLine("Override!");
+    }
+}
+
+...
+
+var x = new A();
+var y = new B();
+var z = new C();
+
+x.Print();
+y.Print();
+z.Print();
+```
+
+```
+Output:
+Hello World!
+Hello World!
+Override!
+```
+
+### Polymorphism
+
+Any code 
+
+### Abstract Methods
+
+If you want a base class to provide a method 
 
 ## Interfaces
 
