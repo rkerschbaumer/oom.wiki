@@ -126,6 +126,8 @@ If a class `Customer `is derived from class `Person`, then `Person` is called **
 
 Class `Customer` is said to **specialize** class `Person`, and class `Person` is said to **generalize** class `Customer`.
 
+A class can have any number of sub-classes, and a sub-class can again be a base class for other (sub-sub-)classes. This means, it is possible to create class hierarchies.
+
 Example:
 
 ```C#
@@ -134,7 +136,14 @@ class Person
 {
     public string Name { get; }
     public DateTime DateOfBirth { get; }
-    public bool HasBirthday => DateTime.Now.Month == DateOfBirth.Month && DateTime.Now.Day == DateOfBirth.Day;
+    public bool HasBirthday
+    {
+        get
+        {
+            return DateTime.Now.Month == DateOfBirth.Month
+                && DateTime.Now.Day == DateOfBirth.Day;
+        }
+    }
 
     // Constructor.
     public Person(string name, DateTime dateOfBirth)
@@ -151,17 +160,23 @@ class Customer : Person
 {
     public int CustomerId { get; }
 
+    // Customer constructor calls inherited Person constructor via ': base(...)' ...
     public Customer(string name, DateTime dateOfBirth, int customerId)
-        : base(name, dateOfBirth) // call to constructor of base class (Person)
+        : base(name, dateOfBirth)
     {
-        // initialize remaining members not inherited from base class
+        // ... and initializes remaining members not inherited from base class
         CustomerId = customerId;
     }
 }
-
 ```
 
-This means, that it inherits all fields, properties and methods, and can also add it's own.
+Private members of the base class are inherited, but are invisible to the child class.
+They are initialized by calling a constructor from the base class via `: base(...)`.
+This pattern guarantees, that encapsulation is also maintained across inheritance hierarchies.
+
+### Abstract Classes
+
+### Abstract Methods, Virtual Methods, and Method Overriding
 
 ## Interfaces
 
