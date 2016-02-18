@@ -3,7 +3,7 @@
   [[images/commit0.png]]
 3. `git status`
   [[images/commit1.png]]
-  shows you that the files you added (folder tasks/Task1) are not yet tracked by git version control
+  shows that the files you added (folder tasks/Task1) are not yet tracked by git version control
   [[images/commit2.png]]
 4. `git add -A` will add all new files to version control
   [[images/commit3.png]]
