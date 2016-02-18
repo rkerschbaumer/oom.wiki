@@ -185,7 +185,7 @@ Private members of the base class are inherited, but are invisible to the child 
 They are initialized by calling a constructor from the base class via `: base(...)`.
 This pattern guarantees, that encapsulation is also maintained across inheritance hierarchies [1].
 
-[1] *There also exists a special visibility called `protected`, which basically means `public` inside sub-classes, and `private` for everything else. NEVER USE `protected` since it clearly violates the encapsulation principle and is usually regarded as bad design.*
+[1] *There also exists a special visibility called `protected`, which basically means `public` inside sub-classes, and `private` for everything else. NEVER USE `protected` since it clearly violates the encapsulation principle and is usually considered bad design.*
 
 ### Abstract Classes
 
@@ -216,21 +216,25 @@ class A
 
 class B : A
 {
+    public override void Print()
+    {
+        Console.WriteLine("I am a B!");
+    }
 }
 
 class C : A
 {
     public override void Print()
     {
-        Console.WriteLine("Override!");
+        Console.WriteLine("I am a C!");
     }
 }
 
 ...
 
-var x = new A();
-var y = new B();
-var z = new C();
+A x = new A();
+B y = new B();
+C z = new C();
 
 x.Print();
 y.Print();
@@ -240,21 +244,128 @@ z.Print();
 ```
 Output:
 Hello World!
-Hello World!
-Override!
+I am a B!
+I am a C!
 ```
 
 ### Polymorphism
 
-Any code 
+We can observe an interesting effect, if we slightly change the above example:
+
+```C#
+A x = new A();
+A y = new B();
+A z = new C();
+```
+
+Although we changed the types of both `y` and `z` to `A`, we still get the same output:
+
+```
+Output:
+Hello World!
+I am a B!
+I am a C!
+```
+
+This means, that **virtual** method calls are not resolved at compile time (which would be `A`'s `Print`-method for all three calls), but at runtime.
+
+When the actual method call happens at runtime, a so-called `dispatch` happens.
+Dependent on the actual type of object that is referenced by the variable (`A`, `B`, or `C`), the appropriate implementation of `Print()` will be called.
 
 ### Abstract Methods
+If a base class wants to provide a common method for all it's sub-classes, but there is no meaningful implementation, then the method can be marked as `abstract`. Abstract methods have no implementation but are virtual. This means, that each base-class has to override the method - "replace" the inherited, non-existing implementation with it's own implementation.
 
-If you want a base class to provide a method 
+```C#
+abstract class A
+{
+    public abstract void Print();
+}
+
+class B : A
+{
+    public override void Print()
+    {
+        Console.WriteLine("I am a B!");
+    }
+}
+
+class C : A
+{
+    public override void Print()
+    {
+        Console.WriteLine("I am a C!");
+    }
+}
+
+...
+
+// A x = new A(); // not possible, abstract class A can't be instantiated
+A y = new B();
+A z = new C();
+
+//x.Print();
+y.Print();
+z.Print();
+```
+
+```
+Output:
+I am a B!
+I am a C!
+```
 
 ## Interfaces
 
-## Polymorphism
+An abstract base class containing **only** abstract methods is called an **interface**.
+It basically specifies **WHAT** it's sub-classes should be able to do, but not **HOW**.
+
+You should use the `interface` keyword instead of `class`.
+When using `interface` you can omit all `abstract` and `public` keywords, and the compiler will also ensure that no method has an implementation.
+
+```C#
+interface A
+{
+    void Print();
+}
+
+class B : A
+{
+    public override void Print()
+    {
+        Console.WriteLine("I am a B!");
+    }
+}
+
+class C : A
+{
+    public override void Print()
+    {
+        Console.WriteLine("I am a C!");
+    }
+}
+
+...
+
+// A x = new A(); // not possible, interfaces can't be instantiated
+A y = new B();
+A z = new C();
+
+//x.Print();
+y.Print();
+z.Print();
+```
+
+```
+Output:
+I am a B!
+I am a C!
+```
+
+There can be no fields in interfaces, because this would not make sense. Fields represent pure data and therefore can't have different "implementations" in sub-classes.
+
+Of course you can define variables of an interface type and assign objects of any type derived from this interface.
+Method calls will again be resolved at runtime, since all interface methods are virtual.
+
 
 # Tasks
 Extend your project (`<your-oom-repository>/tasks/Task2`) you started last time.
