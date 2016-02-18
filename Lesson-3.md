@@ -120,6 +120,49 @@ var cubes = Map(strings, x => x * x * x);
 
 ## Inheritance
 
+A class can be derived (can inherit) from another class, which means it will automatically have all the same fields, properties, and methods, but can also add it's own additional members.
+
+If a class `Customer `is derived from class `Person`, then `Person` is called **base class** or **parent class**, and `Customer` is called **sub-class**, **child class**, or **derived class**.
+
+Class `Customer` is said to **specialize** class `Person`, and class `Person` is said to **generalize** class `Customer`.
+
+Example:
+
+```C#
+// A person.
+class Person
+{
+    public string Name { get; }
+    public DateTime DateOfBirth { get; }
+    public bool HasBirthday => DateTime.Now.Month == DateOfBirth.Month && DateTime.Now.Day == DateOfBirth.Day;
+
+    // Constructor.
+    public Person(string name, DateTime dateOfBirth)
+    {
+         Name = name;
+         DateOfBirth = dateOfBirth;
+    }
+}
+
+// Customer is derived from Person.
+// It has a Name, a DateOfBirth and a HasBirthday property.
+// Additionally to the inherited properties, it also has a CustomerId.
+class Customer : Person
+{
+    public int CustomerId { get; }
+
+    public Customer(string name, DateTime dateOfBirth, int customerId)
+        : base(name, dateOfBirth) // call to constructor of base class (Person)
+    {
+        // initialize remaining members not inherited from base class
+        CustomerId = customerId;
+    }
+}
+
+```
+
+This means, that it inherits all fields, properties and methods, and can also add it's own.
+
 ## Interfaces
 
 ## Polymorphism
