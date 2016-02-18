@@ -322,6 +322,9 @@ It basically specifies **WHAT** it's sub-classes should be able to do, but not *
 You should use the `interface` keyword instead of `class`.
 When using `interface` you can omit all `abstract` and `public` keywords, and the compiler will also ensure that no method has an implementation.
 
+Of course you can define variables of an interface type and assign objects of any type derived from this interface.
+Method calls will again be resolved at runtime, since all interface methods are virtual.
+
 ```C#
 interface A
 {
@@ -362,10 +365,6 @@ I am a C!
 ```
 
 There can be no fields in interfaces, because this would not make sense. Fields represent pure data and therefore can't have different "implementations" in sub-classes.
-
-Of course you can define variables of an interface type and assign objects of any type derived from this interface.
-Method calls will again be resolved at runtime, since all interface methods are virtual.
-
 
 # Tasks
 Extend your project (`<your-oom-repository>/tasks/Task2`) you started last time.
