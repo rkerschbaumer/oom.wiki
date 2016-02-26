@@ -366,6 +366,9 @@ I am a C!
 
 There can be no fields in interfaces, because this would not make sense. Fields represent pure data and therefore can't have different "implementations" in sub-classes.
 
+See also:
+"Protected in interfaces" [https://github.com/bicoom/oom/issues/36]
+
 # Tasks
 Extend your project (`<your-oom-repository>/tasks/Task2`) you started last time.
 
