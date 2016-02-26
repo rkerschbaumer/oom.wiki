@@ -1,3 +1,22 @@
+# Software Quality
+
+## Refactoring
+
+Code refactoring [1] is the process of restructuring and cleaning up existing computer code without changing its external behavior. Refactoring improves code readability and maintainability and reduces complexity. Typically, refactoring applies a series of micro-refactorings, each of which is (usually) a tiny change in the source code that preserves the behaviour of the software. If done extremely well, code refactoring may also resolve hidden, dormant, or undiscovered bugs in the system by simplifying the underlying logic and eliminating unnecessary levels of complexity. If done poorly it may fail the requirement that external functionality not be changed, and/or introduce new bugs.
+
+Before refactoring a section of code, a solid set of automatic unit tests is needed (see next section on how to create such tests). These tests are used to demonstrate that the behavior of code is correct before the refactoring. 
+After the refactoring, the tests are run again to verify the refactoring didn't break the tests. Of course, the tests can never prove that there are no bugs, but the important point is that this process can be cost-effective: good unit tests can catch enough errors to make them worthwhile and to make refactoring safe enough.
+
+[1] based on https://en.wikipedia.org/wiki/Code_refactoring
+
+## Unit Tests
+
+
+
+## Continuous Integration
+
+
+
 # Tasks
 Extend your project (`<your-oom-repository>/tasks/Task2`).
 
