@@ -59,29 +59,34 @@ public void CannotCreateBookWithNegativePrice()
 
 The `[Test]` snippet before each test method is a so-called *attribute*, which is defined by the NUnit library and tells the NUnit-Testrunner that this is a unit test method and should be run.
 
+You can find many more examples in the [Lesson 4 Tests Project](https://github.com/bicoom/oom/tree/master/lessons/lesson4/Tests).
+
 ## Continuous Integration
 
+# Toolbox
 
+## Serialization
+
+## Files
 
 # Tasks
 Extend your project (`<your-oom-repository>/tasks/Task2`).
 
 ## T4.1
-  * Add the Newtonsoft.JSON package to your project.
+  * Use NuGet to add the following packages to your project:
+    * `NUnit`
+    * `NUnit.Runners`
+    * `Newtonsoft.Json`
 
 ## T4.2
-  * Serialize objects of your classes to a .json file.
+  * Add at least 8 unit tests to your project.
 
 ## T4.3
-  * Deserialize (read back) the objects from the .json file.
+  Create an array of several objects of your project's classes.
+  Serialize (write) and deserialize (read) these objects to/from a .json file.
+  Print the contents of the file to the console.
 
 ## T4.4
-  * In the main function, an array of objects of your classes is created, ...
-  * ... written to a .json file (T4.2), ...
-  * ... and read back from the file (T4.3).
-  * Print the JSON text and the deserialized (read back) objects to the console.
-
-## T4.5
   * Commit and push all your work to your git repository.
 
 ## Checklist for Lesson 5
