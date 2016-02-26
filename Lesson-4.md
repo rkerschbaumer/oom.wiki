@@ -21,7 +21,43 @@ In the C#/.NET ecosystem the prevalent package manager is [NuGet](https://www.nu
 
 Please see **Walkthrough NUnit Install** on how to install NUnit via NuGet. 
 
-Now we can start writing unit tests for our project.
+So what exactly IS a unit test?
+
+*A unit test is a piece of code, that invokes a single piece of functionality of your system and then checks a single assumption about the behavior of this functionality.*
+
+In real systems you usually have hundreds or even thousands of such unit tests, which cover all aspects of your system, and can be run automatically using a unit testing framework.
+
+This means, if you change or add code to fix a bug, add new functionality or clean up (refactor) your code base, you can simply run all unit tests and see if you have broken something.
+
+### A simple example
+Let's say we have a very simple `class Book` which has a read-only property `Price` and the specification says that the price must not be negative. From this, we can already derive two unit tests.
+
+First, we expect that when we create a new book object with a certain price, that we will get the same price from the read-only `Price` property of the book.
+
+```C#
+[Test]
+public void PricePropertyReturnsSameValueWeUsedForInitialization()
+{
+    var x = new Book(9.90);
+    Assert.IsTrue(x.Price == 9.90);
+}
+```
+
+Second, we expect that an exception is thrown if we try to create a book object with a negative price.
+
+```C#
+[Test]
+public void CannotCreateBookWithNegativePrice()
+{
+    Assert.Catch(() =>
+    {
+        var x = new Book(-14.99);
+    });
+    
+}
+```
+
+The `[Test]` snippet before each test method is a so-called *attribute*, which is defined by the NUnit library and tells the NUnit-Testrunner that this is a unit test method and should be run.
 
 ## Continuous Integration
 
