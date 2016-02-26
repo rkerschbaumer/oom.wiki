@@ -65,9 +65,26 @@ You can find many more examples in the [Lesson 4 Tests Project](https://github.c
 
 # Toolbox
 
-## Serialization
-
 ## Files
+The static classes `File` and `Directory` in namespace `System.IO` provide a large number of methods to deal with files and directories:
+
+  * `File.Exists`, `File.Delete`, `File.Copy`
+  * `File.WriteAllText`, `File.WriteAllLines`
+  * `File.ReadAllText`, `File.ReadAllLines`
+  * `Directory.Exists`, `Directory.CreateDirectory`, `Directory.Delete`
+  * `Directory.GetFiles`
+  * ...
+
+For example, to print the contents of a text file to the console:
+
+```C#
+string content = File.ReadAllText(@"C:\myfile.txt");
+Console.WriteLine(content);
+```
+
+The `@` in front of the string containing the file path tells the compiler **not** to interpret backslashes `\` as the start of an escape sequence, like for example `\n` for newline.
+
+## Serialization
 
 # Tasks
 Extend your project (`<your-oom-repository>/tasks/Task2`).
