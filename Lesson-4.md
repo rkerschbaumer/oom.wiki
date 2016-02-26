@@ -85,6 +85,14 @@ Console.WriteLine(content);
 The `@` in front of the string containing the file path tells the compiler **not** to interpret backslashes `\` as the start of an escape sequence, like for example `\n` for newline.
 
 ## Serialization
+Real systems usually need to write objects to files or a database. Users usually do not want to enter their data all over again each time they (re)start the system.
+
+Converting an object to a representation that can be stored in a file (e.g. text or a sequence of bytes) is called **serialization**. Recreating an object from such a representation is called **deserialization**.
+
+A very popular format is JSON, because it is (1) a simple human-readable text format, and (2) it can be easily used across different programming languages and systems, especially in web programming.
+
+
+
 
 # Tasks
 Extend your project (`<your-oom-repository>/tasks/Task2`).
