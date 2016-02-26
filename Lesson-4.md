@@ -11,7 +11,17 @@ After the refactoring, the tests are run again to verify the refactoring didn't 
 
 ## Unit Tests
 
+Before we can start writing unit tests, we need to choose and set up a unit testing framework.
+Such a framework provides all the necessary infrastructure and there are several frameworks to choose from.
+A very popular framework for C# is [NUnit](http://www.nunit.org/).
 
+Because we do not want to manually download and install the necessary libraries, we will use a **package manager** to do this for us. A package manager for programming languages is a tool to easily find and install software libraries from a large repository of libraries. Such repositories often contain tens of thousands of different libraries.
+
+In the C#/.NET ecosystem the prevalent package manager is [NuGet](https://www.nuget.org/), therefore we will use NuGet to add the NUnit framework to our project.
+
+Please see **Walkthrough NUnit Install** on how to install NUnit via NuGet. 
+
+Now we can start writing unit tests for our project.
 
 ## Continuous Integration
 
