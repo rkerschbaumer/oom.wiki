@@ -1,5 +1,7 @@
 # Software Quality
 
+A short and very incomplete list of things you should do to create high-quality software.
+
 ## Refactoring
 
 Code refactoring [1] is the process of restructuring and cleaning up existing computer code without changing its external behavior. Refactoring improves code readability and maintainability and reduces complexity. Typically, refactoring applies a series of micro-refactorings, each of which is (usually) a tiny change in the source code that preserves the behaviour of the software. If done extremely well, code refactoring may also resolve hidden, dormant, or undiscovered bugs in the system by simplifying the underlying logic and eliminating unnecessary levels of complexity. If done poorly it may fail the requirement that external functionality not be changed, and/or introduce new bugs.
@@ -62,6 +64,19 @@ The `[Test]` snippet before each test method is a so-called *attribute*, which i
 You can find many more examples in the [Lesson 4 Tests Project](https://github.com/bicoom/oom/tree/master/lessons/lesson4/Tests).
 
 ## Continuous Integration
+
+Imagine you are working on a software project. It may be you alone for some weeks or a large team for years.
+You are using a version control system like git. Of course there are unit tests. Maybe there are different versions of the software. Maybe your system runs on multiple platforms. Maybe you have customized versions for important clients.
+
+Now imagine you fix a bug reported by a client using version 5.7 of your software on MacOS X. How do you know that the changes you made to the code do not break other versions on other platforms. Do you run all the tests for all existing versions on all supported platforms? Every time you make a little change to the source code? This probably is not very efficient. Even if there was such a guideline in your team - in practice it will never be strictly followed by everyone every time.
+
+**Continuous integration (CI) means to completely automate all of these steps.**
+
+In a basic setup, each commit pushed to the version control system (e.g. git) will trigger the continuous integration environment (e.g. TeamCity), which in turn would automatically perform a clean checkout of the source code for each version for each platform and run all the compile/build/test steps for each variation. If something goes wrong, e.g. your change does not compile in an old version of some exotic operating system, then this build target will be flagged as broken and you will be automatically notified.
+
+In more advanced setups, the CI system may also create documentation, package up libraries to be consumed by others, handle versioning, create installers, copy downloadable packages to your web server, and so on.
+
+A continuous integration system that ensures that your current code/software is always in a state that can be deployed to users is also called **continuous delivery** system.
 
 # Toolbox
 
