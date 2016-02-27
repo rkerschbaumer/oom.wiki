@@ -122,9 +122,11 @@ Extend your project (`<your-oom-repository>/tasks/Task2`).
   * Add at least 8 unit tests to your project.
 
 ## T4.3
-  Create an array of several objects of your project's classes.
-  Serialize (write) and deserialize (read) these objects to/from a .json file.
-  Print the contents of the file to the console.
+  * Create an array of several objects of your project's classes.
+  * Serialize (write) and deserialize (read) these objects to/from a .json file.
+  * Print the contents of the file to the console.
+  * Use the examples at http://www.newtonsoft.com/json/help/html/Samples.htm
+  * If you do not succeed in serializing your objects, create an issue at https://github.com/bicoom/oom/issues, including a detailed problem description.
 
 ## T4.4
   * Commit and push all your work to your git repository.
