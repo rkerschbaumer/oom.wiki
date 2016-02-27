@@ -40,10 +40,6 @@
 
 [Create Project](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World)
 
-### NuGet
-
 [NuGet](https://github.com/bicoom/oom/wiki/Walkthrough-NuGet)
-
-### NUnit
 
 [NUnit](https://github.com/bicoom/oom/wiki/Walkthrough-NUnit)
