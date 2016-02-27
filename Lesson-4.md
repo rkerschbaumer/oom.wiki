@@ -120,6 +120,7 @@ Extend your project (`<your-oom-repository>/tasks/Task2`).
 
 ## T4.2
   * Add at least 8 unit tests to your project.
+  * If you do not succeed in setting up your unit tests, create an issue at https://github.com/bicoom/oom/issues, including a detailed problem description.
 
 ## T4.3
   * Create an array of several objects of your project's classes.
