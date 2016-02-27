@@ -21,7 +21,7 @@ Because we do not want to manually download and install the necessary libraries,
 
 In the C#/.NET ecosystem the prevalent package manager is [NuGet](https://www.nuget.org/), therefore we will use NuGet to add the NUnit framework to our project.
 
-Please see **Walkthrough NUnit Install** on how to install NUnit via NuGet. 
+Please see [Walkthrough NuGet](https://github.com/bicoom/oom/wiki/Walkthrough-NuGet) on how to install NUnit via NuGet. 
 
 So what exactly IS a unit test?
 
@@ -105,6 +105,10 @@ Real systems usually need to write objects to files or a database. Users usually
 Converting an object to a representation that can be stored in a file (e.g. text or a sequence of bytes) is called **serialization**. Recreating an object from such a representation is called **deserialization**.
 
 A very popular format is JSON, because it is a simple human-readable text format, and it can be easily used across different programming languages and systems, especially in web programming.
+
+Install the Newtonsoft.Json package for the following examples to work.
+See [Walkthrough NuGet](https://github.com/bicoom/oom/wiki/Walkthrough-NuGet).
+Documentation and Examples can be found at Use the examples at http://www.newtonsoft.com/json/help/html/Samples.htm.
 
 
 
