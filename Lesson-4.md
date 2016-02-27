@@ -89,7 +89,7 @@ Real systems usually need to write objects to files or a database. Users usually
 
 Converting an object to a representation that can be stored in a file (e.g. text or a sequence of bytes) is called **serialization**. Recreating an object from such a representation is called **deserialization**.
 
-A very popular format is JSON, because it is (1) a simple human-readable text format, and (2) it can be easily used across different programming languages and systems, especially in web programming.
+A very popular format is JSON, because it is a simple human-readable text format, and it can be easily used across different programming languages and systems, especially in web programming.
 
 
 
