@@ -34,6 +34,16 @@
 
 [Commit and Push](https://github.com/bicoom/oom/wiki/Walkthrough-Git-Commit-Push)
 
+[Walkthrough Sync your Fork](https://github.com/bicoom/oom/wiki/Walkthrough-Sync-your-Fork)
+
 ### Xamarin Studio / Visual Studio 2015 Community
 
 [Create Project](https://github.com/bicoom/oom/wiki/Walkthrough-Hello-World)
+
+### NuGet
+
+[Walkthrough NuGet](https://github.com/bicoom/oom/wiki/Walkthrough-NuGet)
+
+### NUnit
+
+[Walkthrough NUnit](https://github.com/bicoom/oom/wiki/Walkthrough-NUnit)
