@@ -143,13 +143,12 @@ Complete documentation and many examples can be found at http://www.newtonsoft.c
 Extend your project (`<your-oom-repository>/tasks/Task2`).
 
 ## T4.1
-  * Use NuGet to add the following packages to your project:
+  * Use NuGet to add the following packages to your project ([Walkthrough](https://github.com/bicoom/oom/wiki/Walkthrough-NuGet)):
     * `NUnit`
-    * `NUnit.Runners`
     * `Newtonsoft.Json`
 
 ## T4.2
-  * Add at least 8 unit tests to your project.
+  * Add at least 8 unit tests to your project ([Walkthrough](https://github.com/bicoom/oom/wiki/Walkthrough-NUnit)). 
   * If you do not succeed in setting up your unit tests, create an issue at https://github.com/bicoom/oom/issues, including a detailed problem description.
 
 ## T4.3
