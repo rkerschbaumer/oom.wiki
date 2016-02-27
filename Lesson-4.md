@@ -108,10 +108,36 @@ A very popular format is JSON, because it is a simple human-readable text format
 
 Install the Newtonsoft.Json package for the following examples to work.
 See [Walkthrough NuGet](https://github.com/bicoom/oom/wiki/Walkthrough-NuGet).
-Documentation and Examples can be found at Use the examples at http://www.newtonsoft.com/json/help/html/Samples.htm.
 
+For example, you can use `JsonConvert.SerializeObject` to create a JSON string from an object. 
 
+```C#
+var book = new Book("C# 6.0 in a Nutshell", "978-1491927069", 44.95m, Currency.EUR);
+string s = JsonConvert.SerializeObject(book);
+Console.WriteLine(s);
+```
 
+The JSON string is
+
+```JSON
+{
+  "Title": "C# 6.0 in a Nutshell",
+  "ISBN": "978-1491927069",
+  "Description": "C# 6.0 in a Nutshell",
+  "Price": {
+    "Amount": 44.95,
+    "Unit": 0
+  }
+}
+```
+
+If you want to create a C# object from a JSON string, you can use `JsonConvert.DeserializeObject`.
+
+```C#
+Book x = JsonConvert.DeserializeObject<Book>(s);
+```
+
+Complete documentation and many examples can be found at http://www.newtonsoft.com/json/help/html/Samples.htm.
 
 # Tasks
 Extend your project (`<your-oom-repository>/tasks/Task2`).
