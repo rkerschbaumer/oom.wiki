@@ -2,6 +2,18 @@ Please make sure you have [installed NUnit](https://github.com/bicoom/oom/wiki/W
 
 # Visual Studio 2015
 
+## Prerequisites
+
+  Before working with NUnit in Visual Studio, you need to install a Plug-In that allows Visual Studio to discover and display your NUnit tests.
+
+  [[images/nunit9.png]]
+
+  [[images/nunit10.png]]
+
+  [[images/nunit11.png]]
+
+  [[images/nunit12.png]]
+
 ## Writing Tests
 
   [[images/nunit1.png]]
