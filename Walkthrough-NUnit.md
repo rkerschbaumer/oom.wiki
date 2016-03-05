@@ -36,6 +36,16 @@ Please make sure you have [installed NUnit](https://github.com/bicoom/oom/wiki/W
 
 # Xamarin Studio
 
+## Prerequisites
+
+NUnit 3 only works with Xamarin Studio 6.
+You can either
+  * install package NUnit 2.6.4 (search for `NUnit version:2.6.4` in package manager)
+  * or upgrade Xamarin Studio
+    * menu: Help/Check for Updates
+    * switch to Channel Alpha
+    * upgrade to newest version (currently this is 6.0 Build 4520, as of March 5th, 2016)
+
 ## Writing Tests
 
   [[images/nunitxamarin1.png]]
