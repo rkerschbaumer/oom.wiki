@@ -11,7 +11,8 @@ In this lesson we will review your code and document all problems using the issu
 
 **Lesson 2**
   * commited and pushed **oom/tasks/Task2**
-  * own class implemented
+  * own class 
+    * implemented
     * 1 constructor
     * 2 public properties
     * 1 public method
@@ -22,7 +23,8 @@ In this lesson we will review your code and document all problems using the issu
     * public method called, effects printed
 
 **Lesson 3**
-  * interface implemented
+  * interface
+    * implemented
     * existing class changed to implement interface
     * additional class implementing interface added
   * main
