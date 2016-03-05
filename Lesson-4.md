@@ -78,6 +78,15 @@ In more advanced setups, the CI system may also create documentation, package up
 
 A continuous integration system that ensures that your current code/software is always in a state that can be deployed to users is also called **continuous delivery** system.
 
+### Example
+Using the free (for open source github projects) CI service ([AppVeyor](https://www.appveyor.com/)), all projects in the oom/lessons directory are built on each new commit that is pushed to the oom repository. In addition, all unit tests are executed. The result can be seen here:
+
+lessons/
+  * lesson1 [![Build status](https://ci.appveyor.com/api/projects/status/sly26u733h5p6dbc?svg=true)](https://ci.appveyor.com/project/bicoom/oom-x9b3l)
+  * lesson2 [![Build status](https://ci.appveyor.com/api/projects/status/w7rjmh0y9u394xn2?svg=true)](https://ci.appveyor.com/project/bicoom/oom-61ebt)
+  * lesson3 [![Build status](https://ci.appveyor.com/api/projects/status/olpjs9vra5bdnppy?svg=true)](https://ci.appveyor.com/project/bicoom/oom-8xqfv)
+  * lesson4 [![Build status](https://ci.appveyor.com/api/projects/status/6e5h7fiyhtwdpbce?svg=true)](https://ci.appveyor.com/project/bicoom/oom)
+
 # Toolbox
 
 ## Files
