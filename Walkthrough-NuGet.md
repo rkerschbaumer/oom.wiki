@@ -19,7 +19,7 @@ How to install NUnit and Newtonsoft.Json via NuGet.
 
   [[images/nuget4.png]]
 
-4. Finally, click on *Installed* and you should see all three installed packages.
+4. Finally, click on *Installed* and you should see all two installed packages.
 
   [[images/nuget5.png]]
 
