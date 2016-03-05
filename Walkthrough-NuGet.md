@@ -15,17 +15,11 @@ How to install NUnit and Newtonsoft.Json via NuGet.
 
   [[images/nuget2.png]]
 
-3. Install package *NUnitTestAdapter*.
-
-  This will add a Visual Studio extension so you can run the tests inside Visual Studio.
- 
-  [[images/nuget3.png]]
-
-4. Install package *Newtonsoft.Json*.
+3. Install package *Newtonsoft.Json*.
 
   [[images/nuget4.png]]
 
-5. Finally, click on *Installed* and you should see all three installed packages.
+4. Finally, click on *Installed* and you should see all three installed packages.
 
   [[images/nuget5.png]]
 
