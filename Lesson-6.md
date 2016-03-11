@@ -41,6 +41,15 @@ while (e.MoveNext()) WriteLine(e.Current);
 All data structures in C# implement the `IEnumerable` interface.
 Your own types can also implement the interface, if you'd like to *foreach* over them. 
 
+#### Linq
+The `System.Linq` namespace provides a large number of generic methods to work with enumerable sequences of values:
+* Select - applies a user-specified function to each value of a sequence
+* Where - filers values using a user-specified function
+* Take, Skip - takes or skips a user-specified number of values from a sequence
+* First - returns first value of the sequence
+* ...
+
+#### yield return
 It's also possible to write methods that return a sequence of values (`IEnumerable<T>`) one value at a time using the `yield return` statement.
 
 For example, the following method generates the positive integers (Natural Numbers) by yielding one value at a time
@@ -95,6 +104,13 @@ Now each time the mouse moves, the x- and y-position of the mouse cursor (relati
 
 #### IObservable/IObserver
 
+The event keyword is part of C# since the beginning. Unfortunately, over the years it became clear that the design of this language feature was not perfect and other alternatives emerged. One of these alternatives is **Rx** which stands for Reactive Extensions (where reactive is just another word for push-based programming).
 
+Rx is implemented as a library (NuGet package **Rx-Main**) and is based on two interfaces
+* `IObservable`, which represents a producer of values, and
+* `IObserver`, which represents a consumer of values.
 
-# Tasks
+Consumers (IObservers) can **subscribe** to producers (`IObservable`). In contrast to the 'old' event mechanism, such observable sequences also have a well-defined notion of exception handling and cancellation. In a way the design is also very similar to IEnumerable sequences, as it is possible to implement generic methods (similar to Linq) which create new reactive sequences from existing reactive sequences, e.g. `Where`, `Select`, aso., but also many time-based operators, e.g. `Sample`. 
+
+# Asynchrony
+
