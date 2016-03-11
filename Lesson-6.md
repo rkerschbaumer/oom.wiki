@@ -140,27 +140,12 @@ A very useful abstraction which can help in such a kind of system is **futures**
 
 In C# the type `Task<T>` implements this concept. For example, a `Task<string>` represents a string that will be available at some point in the future. Although you can get the concrete value using `Task`'s `.Result` property, it usually is a bad idea to directly access this property - your program will simply block until the value becomes available.
 
-## Continuation-based Programming
+The correct way to use **promises** is to register one or more so-called **continuation functions** which are executed as soon as the result is available. This is very similar to subscribing to a push-based sequences, but only for a single value - the result. In C# you can use `Task<T>`s `ContinueWith` method to register a continuation.
 
-A much better way to use such **promises** is to say 'Here is a function (or method) that should be executed as soon as the result becomes available'. Such a function is called **continuation function**. 
+## IO-bound vs. CPU-bound
+There are two main scenarios for `Task<T>` and continuation-based programming.
 
-```C#
-Task<string> futureString = ...;
+If you interact with other systems, e.g. web services, databases, file system, etc., you usually have latency. This means, that after you sent your request, it takes some time until this request is received, processed and the result is sent back. If you simply wait until the result arrives, your program will not do anything useful while waiting for the result. The process or thread will simply block. This is called IO-bound - your program blocks waiting for disk or network IO.
+Using continuation-based programming in such scenarios is a very good idea and can boost the throughput of your system.
 
-var futureStatus = futureString.ContinueWith(s =>
-{
-    Console.WriteLine($"String has arrived - storing in database.");
-    try
-    {
-       /* database code ... */
-       return true; // everything worked, return true
-    }
-    catch
-    {   // there was a problem
-        return false;
-    }
-});
-
-futureStatus .ContinueWith(x => Console.WriteLine($"String was stored in DB: status = {x}");
-```
-
+If you have to perform expensive computations, it usually is a good idea to hand off such tasks to worker threads to keep your main thread responsive. Not only will this enable the system to continue to react to incoming events, but on multi-core systems you can also perform multiple such computations in parallel on multiple cores. In this case your system is CPU-bound. In this scenario continuation-based programming is useful to orchestrate chains of computations. 
