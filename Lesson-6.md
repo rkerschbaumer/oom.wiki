@@ -12,7 +12,7 @@ Almost all programs have to deal with sequences of values, e.g.
 * network packets
 * ...
 
-If the consumer of the data (a part of your program) is in control of when to process the next value in the sequence, this is called **pull*. The most simple example is a `foreach` loop over a list of values. In each iteration the consumer basically says *give me the next value*. It does not matter how long such an iteration takes.
+If the consumer of the data (a part of your program) is in control of when to process the next value in the sequence, this is called **pull**. The most simple example is a `foreach` loop over a list of values. In each iteration the consumer basically says *give me the next value*. It does not matter how long such an iteration takes.
 
 There is also the opposite scenario, where the values of a sequence are **pushed** to the consumer (a part of your program) by a producer of values (another part of your program or some external mechanism). In this scenario, the consumer does not control the rate at which values arrive. A typical example is user input, like e.g. mouse movements. A program cannot control when a user moves the mouse and can only react.
 
@@ -174,3 +174,4 @@ Task<double> result = Task.Run(ComputationThatTakesAReallyLongTime);
 ```
 
 which will run the given method on a separate worker thread and return a `Task<double>`. Again, we can register a continuation.
+
