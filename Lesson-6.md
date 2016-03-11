@@ -62,4 +62,39 @@ WriteLine("enumerables: print the first 10 natural numbers");
 var firstTenNaturalNumbers = NaturalNumbers().Take(10);
 foreach (var i in firstTenNaturalNumbers) WriteLine(i);
 ```
+
+### Push (Events and the Observer Pattern)
+
+In C# there are two built-in ways to deal with push sequences:
+* events
+* observables
+
+#### Event Keyword
+Events are built into the language. There is an `event` keyword which is used to define *producers* of values, and the `+=` and `-=` operators can be used to register/unregister methods to be called each time a new value arrives.
+
+For example, the WinForms library which is used to create Graphical User Interfaces (GUIs) makes heavy use of events.
+(there are multiple other/newer libraries for GUI programming, e.g. WPF, but WinForms is relatively simple and therefore well suited for this lesson).
+
+We first create an empty window using the `Form` class:
+
+```C#
+var w = new Form() { Text = "Lesson 6", Width = 800, Height = 600 };
+```
+
+The `Form` class defines a large number of events, e.g.
+
+`public event MouseEventHandler MouseMove;`
+
+which pushes the current mouse position each time the user moves the mouse.
+
+We can subscribe to the event (register a method, also called event handler) using a lambda expression:
+
+`w.MouseMove += (sender, eventArgs) => WriteLine($"[MouseMove event] ({eventArgs.X}, {eventArgs.Y})");`
+
+Now each time the mouse moves, the x- and y-position of the mouse cursor (relative to the upper left corner of the window) will be printed to the console.
+
+#### IObservable/IObserver
+
+
+
 # Tasks
