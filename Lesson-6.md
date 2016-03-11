@@ -148,4 +148,29 @@ There are two main scenarios for `Task<T>` and continuation-based programming.
 If you interact with other systems, e.g. web services, databases, file system, etc., you usually have latency. This means, that after you sent your request, it takes some time until this request is received, processed and the result is sent back. If you simply wait until the result arrives, your program will not do anything useful while waiting for the result. The process or thread will simply block. This is called IO-bound - your program blocks waiting for disk or network IO.
 Using continuation-based programming in such scenarios is a very good idea and can boost the throughput of your system.
 
-If you have to perform expensive computations, it usually is a good idea to hand off such tasks to worker threads to keep your main thread responsive. Not only will this enable the system to continue to react to incoming events, but on multi-core systems you can also perform multiple such computations in parallel on multiple cores. In this case your system is CPU-bound. In this scenario continuation-based programming is useful to orchestrate chains of computations. 
+Example IO-bound:
+In our `ExchangeRates` example we used
+```C#
+string data = new WebClient().DownloadString(url);
+```
+to download the current exchange rate from a web service. Unfortunately the `DownloadString` call will block our program until the result has been returned from the web-service. This could take seconds or even much longer if the service is currently not reachable and we have to wait for a timeout. If instead we use
+```C#
+Task<string> futureData = new WebClient().DownloadStringAsync(url);
+```
+then the method call returns immediately by returning not a `string`, but a `Task<string>`. We can register a continuation function and we will never block.
+
+If you have to perform expensive computations, it usually is a good idea to hand off such tasks to worker threads to keep your main thread responsive. Not only will this enable the system to continue to react to incoming events, but on multi-core systems you can also perform multiple such computations in parallel on multiple cores. In this case your system is CPU-bound. In this scenario continuation-based programming is useful to orchestrate chains of computations.
+
+Example CPU-bound:
+Instead of performing an expensive computation like this, which will block
+```C#
+double result = ComputationThatTakesAReallyLongTime();
+```
+
+we could also
+
+```C#
+Task<double> result = Task.Run(ComputationThatTakesAReallyLongTime);
+```
+
+which will run the given method on a separate worker thread and return a `Task<double>`. Again, we can register a continuation.
