@@ -49,7 +49,7 @@ The `System.Linq` namespace provides a large number of generic methods to work w
 * First - returns first value of the sequence
 * ...
 
-#### yield return
+#### `yield return` Keyword
 It's also possible to write methods that return a sequence of values (`IEnumerable<T>`) one value at a time using the `yield return` statement.
 
 For example, the following method generates the positive integers (Natural Numbers) by yielding one value at a time
@@ -78,7 +78,7 @@ In C# there are two built-in ways to deal with push sequences:
 * events
 * observables
 
-#### Event Keyword
+#### `event` Keyword
 Events are built into the language. There is an `event` keyword which is used to define *producers* of values, and the `+=` and `-=` operators can be used to register/unregister methods to be called each time a new value arrives.
 
 For example, the WinForms library which is used to create Graphical User Interfaces (GUIs) makes heavy use of events.
@@ -110,7 +110,25 @@ Rx is implemented as a library (NuGet package **Rx-Main**) and is based on two i
 * `IObservable`, which represents a producer of values, and
 * `IObserver`, which represents a consumer of values.
 
-Consumers (IObservers) can **subscribe** to producers (`IObservable`). In contrast to the 'old' event mechanism, such observable sequences also have a well-defined notion of exception handling and cancellation. In a way the design is also very similar to IEnumerable sequences, as it is possible to implement generic methods (similar to Linq) which create new reactive sequences from existing reactive sequences, e.g. `Where`, `Select`, aso., but also many time-based operators, e.g. `Sample`. 
+Consumers (IObservers) can **subscribe** to producers (`IObservable`). In contrast to the 'old' event mechanism, such observable sequences also have a well-defined notion of exception handling and cancellation. In a way the design is also very similar to IEnumerable sequences, as it is possible to implement generic methods (similar to Linq) which create new reactive sequences from existing reactive sequences, e.g. `Where`, `Select`, aso., but also many time-based operators, e.g. `Sample`.
+
+For example:
+```C#
+// use Observable.FromEventPattern to convert the MouseMove event to an IObservable
+IObservable<Point> moves = Observable.FromEventPattern<MouseEventArgs>(w, "MouseMove").Select(x => x.EventArgs.Location);
+
+// subscribe to positions where X > 50
+var subscription = moves
+    .Where(e => e.X > 50)
+    .Subscribe(e => WriteLine($"[MouseMove] ({e.X}, {e.Y})"))
+    ;
+
+// unsubscribe if a key is pressed
+Observable.FromEventPattern<KeyEventArgs>(w, "KeyDown")
+    .Take(1)
+    .Subscribe(k => { subscription.Dispose(); WriteLine("unsubscribed"); })
+    ;
+```
 
 # Asynchrony
 
