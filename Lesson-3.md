@@ -372,6 +372,10 @@ See also:
 # Tasks
 Extend your project (`<your-oom-repository>/tasks/Task2`) you started last time.
 
+You can keep on working in the `tasks/Task2` directory.
+Or, if you want, you can also create a new `tasks/Task3` project.
+It's up to you!
+
 ## T3.1
   * Invent and implement an **interface** similar to the [IItem](https://github.com/bicoom/oom/blob/master/lessons/lesson3/lesson3/IItem.cs) interface we created in lesson 3.
 
