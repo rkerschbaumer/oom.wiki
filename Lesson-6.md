@@ -18,7 +18,7 @@ There is also the opposite scenario, where the values of a sequence are **pushed
 
 Push scenarios are typically more complex since there is concurrency involved. There are at least two parts of the system (usually more) that are running concurrently (a producer and a consumer of values). If such concurrent threads of execution have to interact, you need to think about synchronization, which is hard (and out of scope of this lesson). Another possible problem is, that a producer may overwhelm the consumer by pushing values at a rate too high for the consumer to keep up with. In such a scenario, you need to think about buffering or creating more consumers running in parallel - also not easy and also out of scope.
 
-### Pull - foreach and IEnumerable
+### Pull (Foreach and IEnumerable)
 
 In C# you can use `foreach` on every type that implements the `IEnumerable` interface. This interface defines a single operation `GetEnumerator`, which returns an enumerator object which basically has 2 operations:
 * `bool MoveNext()` moves to the next value in the sequence (and returns false if there is no next value)
