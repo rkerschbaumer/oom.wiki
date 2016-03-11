@@ -46,6 +46,9 @@ You can either
     * switch to Channel Alpha
     * upgrade to newest version (currently this is 6.0 Build 4520, as of March 5th, 2016)
 
+If you use Linux, you may have to install `monodevelop-nunit` to get all the unit test features inside Xamarain Studio.
+Also see http://www.mono-project.com/docs/getting-started/install/linux/.
+
 ## Writing Tests
 
   [[images/nunitxamarin1.png]]
@@ -65,4 +68,3 @@ You can either
   [[images/nunitxamarin7.png]]
 
   [[images/nunitxamarin8.png]]
-
