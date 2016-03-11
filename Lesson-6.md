@@ -115,7 +115,9 @@ Consumers (IObservers) can **subscribe** to producers (`IObservable`). In contra
 For example:
 ```C#
 // use Observable.FromEventPattern to convert the MouseMove event to an IObservable
-IObservable<Point> moves = Observable.FromEventPattern<MouseEventArgs>(w, "MouseMove").Select(x => x.EventArgs.Location);
+IObservable<Point> moves = Observable.FromEventPattern<MouseEventArgs>(w, "MouseMove")
+    .Select(x => x.EventArgs.Location) // ... only interested in the position
+    ;
 
 // subscribe to positions where X > 50
 var subscription = moves
@@ -125,10 +127,40 @@ var subscription = moves
 
 // unsubscribe if a key is pressed
 Observable.FromEventPattern<KeyEventArgs>(w, "KeyDown")
-    .Take(1)
+    .Take(1) // create new sequence containing only the first value
     .Subscribe(k => { subscription.Dispose(); WriteLine("unsubscribed"); })
     ;
 ```
 
 # Asynchrony
+
+When you start creating reactive systems you soon end up in a position, where you not only deal with push-based sequences of values (or events), but also with push-based control flow in your program. This means, that in real-world systems you not simply execute a single method (callback function) for each incoming value, but these methods will usually have control flow (if-statements, exception handling, loops, etc.) and produce/push new values themselves. Such code is quite hard to understand and debug, since the order in which parts of your program execute now depends on the timing and order in which events or results are pushed into the system. This quickly can become very chaotic and is aptly named **callback hell**.
+
+A very useful abstraction which can help in such a kind of system is **futures** or **promises** and so-called **continuation-based** programming. A **future** or **promise** is a thing that represents a value (a result) that will be available at some later point in time (in the future).
+
+In C# the type `Task<T>` implements this concept. For example, a `Task<string>` represents a string that will be available at some point in the future. Although you can get the concrete value using `Task`'s `.Result` property, it usually is a bad idea to directly access this property - your program will simply block until the value becomes available.
+
+## Continuation-based Programming
+
+A much better way to use such **promises** is to say 'Here is a function (or method) that should be executed as soon as the result becomes available'. Such a function is called **continuation function**. 
+
+```C#
+Task<string> futureString = ...;
+
+var futureStatus = futureString.ContinueWith(s =>
+{
+    Console.WriteLine($"String has arrived - storing in database.");
+    try
+    {
+       /* database code ... */
+       return true; // everything worked, return true
+    }
+    catch
+    {   // there was a problem
+        return false;
+    }
+});
+
+futureStatus .ContinueWith(x => Console.WriteLine($"String was stored in DB: status = {x}");
+```
 
