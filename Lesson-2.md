@@ -382,7 +382,7 @@ Done.
     * 1 constructor
     * 2 public properties (like Title or ISBN)
     * 1 public method (like UpdatePrice)
-    * 1 private field (like m_price)
+    * 1 private field (like m_price); please keep in mind that all fields should be private
 
 ## T2.3
   * Add code to your main function, which
