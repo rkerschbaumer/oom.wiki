@@ -132,6 +132,20 @@ Observable.FromEventPattern<KeyEventArgs>(w, "KeyDown")
     ;
 ```
 
+In order to create your own 'producer' (IObservable) you can use `Subject<T>`.
+
+```C#
+var producer = new Subject<int>();
+
+producer.Subscribe(x => Console.WriteLine($"received value {x}"));
+
+for (var i = 0; i < 100; i++)
+{
+    System.Threading.Thread.Sleep(TimeSpan.FromSeconds(1));
+    producer.OnNext(i); // push value i to subscribers
+}
+```
+
 # Asynchrony
 
 When you start creating reactive systems you soon end up in a position, where you not only deal with push-based sequences of values (or events), but also with push-based control flow in your program. This means, that in real-world systems you not simply execute a single method (callback function) for each incoming value, but these methods will usually have control flow (if-statements, exception handling, loops, etc.) and produce/push new values themselves. Such code is quite hard to understand and debug, since the order in which parts of your program execute now depends on the timing and order in which events or results are pushed into the system. This quickly can become very chaotic and is aptly named **callback hell**.
@@ -152,10 +166,12 @@ Example IO-bound:
 In our `ExchangeRates` example we used
 ```C#
 string data = new WebClient().DownloadString(url);
+Console.WriteLine(data);
 ```
 to download the current exchange rate from a web service. Unfortunately the `DownloadString` call will block our program until the result has been returned from the web-service. This could take seconds or even much longer if the service is currently not reachable and we have to wait for a timeout. If instead we use
 ```C#
 Task<string> futureData = new WebClient().DownloadStringAsync(url);
+futureData.ContinueWith(t => Console.WriteLine(t.Result));
 ```
 then the method call returns immediately by returning not a `string`, but a `Task<string>`. We can register a continuation function and we will never block.
 
@@ -175,3 +191,44 @@ Task<double> result = Task.Run(ComputationThatTakesAReallyLongTime);
 
 which will run the given method on a separate worker thread and return a `Task<double>`. Again, we can register a continuation.
 
+## async/await
+
+Instead of ContinueWith you can also use the `await` keyword. For example, instead of
+```C#
+Task<string> futureData = new WebClient().DownloadStringAsync(url);
+futureData.ContinueWith(t => Console.WriteLine(t.Result));
+```
+you can write
+```C#
+string data = await new WebClient().DownloadStringAsync(url);
+Console.WriteLine(data);
+```
+which the compiler will rewrite into ContinueWith-style, similar to the first example.
+
+**Important**: You can use the await keyword only in methods that return a Task and are marked with the `async` keyword.
+
+See also [await (C# Reference)](https://msdn.microsoft.com/library/hh156528.aspx).
+
+# Tasks
+Extend your project.
+
+You can keep on working in your previous project.
+Or, if you want, you can also create a new `tasks/Task6` project.
+It's up to you!
+
+## T6.1
+  * Use NuGet to add the **Rx-Main** package to your project.
+  * Add using statements for `System.Reactive.Linq` and `System.Reactive.Subjects`.
+  * Create a `Subject<T>` where `T` is one of your classes (e.g. `Book`) to simulate an external system pushing new T objects into your system.
+  * Experiment with different Rx queries.
+  * Also see http://rxwiki.wikidot.com/101samples.
+
+## T6.2
+  * Experiment with asynchronous programming, e.g.
+    * starting tasks using Task.Run
+    * creating continuations using ContinueWith
+    * using async/await 
+
+## Checklist for Lesson 7
+  1. be prepared to log in to your github account ...
+  2. ... and present and explain your experiments
