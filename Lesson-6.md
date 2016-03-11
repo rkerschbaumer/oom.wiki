@@ -1,3 +1,65 @@
 # Events and Asynchrony
 
+## Push vs. Pull
+
+Almost all programs have to deal with sequences of values, e.g.
+* arrays or lists of values
+* lines in a file
+* mouse movements
+* keyboard input
+* timer events
+* sensor inputs
+* network packets
+* ...
+
+If the consumer of the data (a part of your program) is in control of when to process the next value in the sequence, this is called **pull*. The most simple example is a `foreach` loop over a list of values. In each iteration the consumer basically says *give me the next value*. It does not matter how long such an iteration takes.
+
+There is also the opposite scenario, where the values of a sequence are **pushed** to the consumer (a part of your program) by a producer of values (another part of your program or some external mechanism). In this scenario, the consumer does not control the rate at which values arrive. A typical example is user input, like e.g. mouse movements. A program cannot control when a user moves the mouse and can only react.
+
+Push scenarios are typically more complex since there is concurrency involved. There are at least two parts of the system (usually more) that are running concurrently (a producer and a consumer of values). If such concurrent threads of execution have to interact, you need to think about synchronization, which is hard (and out of scope of this lesson). Another possible problem is, that a producer may overwhelm the consumer by pushing values at a rate too high for the consumer to keep up with. In such a scenario, you need to think about buffering or creating more consumers running in parallel - also not easy and also out of scope.
+
+### Pull - foreach and IEnumerable
+
+In C# you can use `foreach` on every type that implements the `IEnumerable` interface. This interface defines a single operation `GetEnumerator`, which returns an enumerator object which basically has 2 operations:
+* `bool MoveNext()` moves to the next value in the sequence (and returns false if there is no next value)
+* `Current` is a property holding the current value of the sequence
+
+The compiler simply rewrites a foreach loop into a while loop.
+
+For example, the following loop 
+```C#
+var xs = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8 };
+foreach (var x in xs) WriteLine(x);
+```
+is rewritten to
+```C#          
+var xs = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8 };
+var e = xs.GetEnumerator();
+while (e.MoveNext()) WriteLine(e.Current);
+```
+
+All data structures in C# implement the `IEnumerable` interface.
+Your own types can also implement the interface, if you'd like to *foreach* over them. 
+
+It's also possible to write methods that return a sequence of values (`IEnumerable<T>`) one value at a time using the `yield return` statement.
+
+For example, the following method generates the positive integers (Natural Numbers) by yielding one value at a time
+(and of course it will overflow at some point):
+
+```C#
+public static IEnumerable<long> NaturalNumbers()
+{
+    long i = 1;
+    while (true) yield return i++;
+}
+```
+
+When calling such a method, its code will not be executed immediately, but a compiler-generated object implementing `IEnumerable<T>` will be returned. Only if you start iterating over this object (e.g. using foreach) then each `MoveNext` will execute the method's code up to the next `yield return` which gives a new value for `Current`. The state of the method (all its variables) will be remembered and the next call to `MoveNext` will resume execution until the next `yield return` is reached.
+
+For example
+```C#
+WriteLine("enumerables: print the first 10 natural numbers");
+var firstTenNaturalNumbers = NaturalNumbers().Take(10);
+foreach (var i in firstTenNaturalNumbers) WriteLine(i);
+```
 # Tasks
