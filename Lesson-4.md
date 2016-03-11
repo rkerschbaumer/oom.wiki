@@ -149,7 +149,11 @@ Book x = JsonConvert.DeserializeObject<Book>(s);
 Complete documentation and many examples can be found at http://www.newtonsoft.com/json/help/html/Samples.htm.
 
 # Tasks
-Extend your project (`<your-oom-repository>/tasks/Task2`).
+Extend your project.
+
+You can keep on working in the `tasks/Task2` or `tasks/Task3` directory.
+Or, if you want, you can also create a new `tasks/Task4` project.
+It's up to you!
 
 ## T4.1
   * Use NuGet to add the following packages to your project ([Walkthrough](https://github.com/bicoom/oom/wiki/Walkthrough-NuGet)):
